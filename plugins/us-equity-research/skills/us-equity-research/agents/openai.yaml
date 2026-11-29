@@ -1,0 +1,10 @@
+interface:
+  display_name: "US Equity Research"
+  short_description: "Daily US market read, flows & positioning, technical levels, forward valuation, earnings and position plans"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#B4232A"
+  default_prompt: "Use $us-equity-research to give me today's US market read: breadth, macro, SPY/QQQ levels, flows and positioning, and a plan by investor type."
+
+policy:
+  allow_implicit_invocation: true

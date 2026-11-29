@@ -1,0 +1,14 @@
+{
+  "name": "reecemiao-skills",
+  "description": "Reece Miao's agent skills for markets and finance.",
+  "owner": { "name": "Reece Miao", "url": "https://github.com/reecemiao" },
+  "plugins": [
+    {
+      "name": "us-equity-research",
+      "source": "./plugins/us-equity-research",
+      "description": "US equity research and market analysis: a daily market-structure workflow (macro, index levels, CTA/options/positioning flows, breadth), sector and single-stock technical levels, earnings previews/reviews, and rule-based position plans.",
+      "category": "finance",
+      "keywords": ["equity-research", "stock-market", "market-analysis", "trading", "earnings", "options-flow", "cta", "technical-analysis"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "reecemiao-skills",
+  "interface": { "displayName": "Reece Miao Skills" },
+  "plugins": [
+    {
+      "name": "us-equity-research",
+      "source": { "source": "local", "path": "./plugins/us-equity-research" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Finance"
+    }
+  ]
+}

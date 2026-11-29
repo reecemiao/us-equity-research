@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "us-equity-research",
+  "version": "1.0.0",
+  "description": "US equity research and market analysis: a daily market-structure workflow (macro, index levels, CTA/options/positioning flows, breadth), sector and single-stock technical levels, earnings previews/reviews, and rule-based position plans.",
+  "author": { "name": "Reece Miao", "url": "https://github.com/reecemiao" },
+  "homepage": "https://github.com/reecemiao/us-equity-research",
+  "repository": "https://github.com/reecemiao/us-equity-research",
+  "license": "MIT",
+  "keywords": ["equity-research", "stock-market", "market-analysis", "trading", "earnings", "options-flow", "cta", "technical-analysis"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "US Equity Research",
+        "shortDescription": "Daily US market analysis, flows, levels, earnings and position plans",
+        "longDescription": "US equity research and market analysis: a daily market-structure workflow (macro, index levels, CTA/options/positioning flows, breadth), sector and single-stock technical levels, earnings previews/reviews, and rule-based position plans. Educational analysis only, not investment advice.",
+        "developerName": "Reece Miao",
+        "category": "Finance",
+        "capabilities": ["Read"],
+        "websiteURL": "https://github.com/reecemiao/us-equity-research",
+        "defaultPrompt": "Give me today's US market read: macro, SPY/QQQ levels, flows and positioning, sectors, and a watchlist plan.",
+        "brandColor": "#B4232A",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
