@@ -66,13 +66,13 @@ Or from your shell: `claude plugin marketplace add reecemiao/us-equity-research 
 
 ### claude.ai and Claude Desktop
 
-1. Download [`dist/us-equity-research.zip`](dist/us-equity-research.zip) (or the ZIP on the latest [Release](../../releases)).
+1. Download [`dist/us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/raw/main/dist/us-equity-research.zip).
 2. Make sure code execution / file creation is enabled (Settings → Capabilities).
 3. Go to **Customize → Skills → + → Create skill → Upload a skill**, and choose the ZIP.
 
 ### ChatGPT (web/desktop)
 
-1. Download [`dist/us-equity-research.zip`](dist/us-equity-research.zip).
+1. Download [`dist/us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/raw/main/dist/us-equity-research.zip).
 2. In the sidebar open **Plugins → Skills tab → Create → Upload from your computer**, and choose the ZIP. Personal skills are available on Business, Enterprise, Edu and Healthcare plans; desktop and web/mobile install separately.
 3. Use it automatically, or mention it with `@us-equity-research`.
 
