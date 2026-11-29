@@ -48,7 +48,6 @@ plugins/us-equity-research/
         └── position_plan.py          # R/R, tranche weights, options-implied range
 .claude-plugin/marketplace.json       # Claude Code marketplace
 .agents/plugins/marketplace.json      # Codex / ChatGPT marketplace
-dist/us-equity-research.zip           # upload package for claude.ai and ChatGPT
 ```
 
 ---
@@ -66,13 +65,13 @@ Or from your shell: `claude plugin marketplace add reecemiao/us-equity-research 
 
 ### claude.ai and Claude Desktop
 
-1. Download [`dist/us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/raw/main/dist/us-equity-research.zip).
+1. Download [`us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/releases/latest/download/us-equity-research.zip) from the latest [Release](https://github.com/reecemiao/us-equity-research/releases/latest).
 2. Make sure code execution / file creation is enabled (Settings → Capabilities).
 3. Go to **Customize → Skills → + → Create skill → Upload a skill**, and choose the ZIP.
 
 ### ChatGPT (web/desktop)
 
-1. Download [`dist/us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/raw/main/dist/us-equity-research.zip).
+1. Download [`us-equity-research.zip`](https://github.com/reecemiao/us-equity-research/releases/latest/download/us-equity-research.zip) from the latest [Release](https://github.com/reecemiao/us-equity-research/releases/latest).
 2. In the sidebar open **Plugins → Skills tab → Create → Upload from your computer**, and choose the ZIP. Personal skills are available on Business, Enterprise, Edu and Healthcare plans; desktop and web/mobile install separately.
 3. Use it automatically, or mention it with `@us-equity-research`.
 
@@ -100,7 +99,7 @@ Copy `plugins/us-equity-research/skills/us-equity-research/` into `~/.claude/ski
 ## Releasing a new version
 
 1. Bump `version` in `plugins/us-equity-research/plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` and the `metadata.version` in `SKILL.md`.
-2. Run `./tools/build_zip.sh && python3 tools/validate.py` locally (optional), then commit and push.
+2. Run `./tools/build_zip.sh && python3 tools/validate.py` locally (optional; `dist/` is git-ignored), then commit and push.
 3. On GitHub open **Actions → Release → Run workflow**, enter the tag (e.g. `v1.0.1`) and run it.
 
 The workflow rebuilds the ZIP, validates the skill and manifests, creates the tag and release, and attaches `us-equity-research.zip`. Pushing a `v*.*.*` tag, or publishing a release by hand in the GitHub UI, triggers the same job. The latest ZIP is always at `https://github.com/reecemiao/us-equity-research/releases/latest/download/us-equity-research.zip`.
