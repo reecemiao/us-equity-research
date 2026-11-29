@@ -97,11 +97,15 @@ Copy `plugins/us-equity-research/skills/us-equity-research/` into `~/.claude/ski
 
 ---
 
-## Rebuilding the ZIP
+## Releasing a new version
 
-```bash
-./tools/build_zip.sh   # writes dist/us-equity-research.zip with the skill folder at the top level
-```
+1. Bump `version` in `plugins/us-equity-research/plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` and the `metadata.version` in `SKILL.md`.
+2. Run `./tools/build_zip.sh && python3 tools/validate.py` locally (optional), then commit and push.
+3. On GitHub open **Actions → Release → Run workflow**, enter the tag (e.g. `v1.0.1`) and run it.
+
+The workflow rebuilds the ZIP, validates the skill and manifests, creates the tag and release, and attaches `us-equity-research.zip`. Pushing a `v*.*.*` tag, or publishing a release by hand in the GitHub UI, triggers the same job. The latest ZIP is always at `https://github.com/reecemiao/us-equity-research/releases/latest/download/us-equity-research.zip`.
+
+Every push to `main` also runs **Validate** (manifest JSON, version agreement, 200-character description limit, ZIP layout, scripts).
 
 ## Provenance
 
