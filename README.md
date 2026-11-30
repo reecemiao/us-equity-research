@@ -42,6 +42,7 @@ plugins/us-equity-research/
     │   ├── sector-theme-playbooks.md # AI capex chain, circular financing, semis vs software, memory…
     │   ├── case-studies.md           # 19 dated worked examples (2025–26)
     │   ├── heuristics.md             # decision maxims
+    │   ├── data-sources.md           # IBKR + Financial Datasets calls per input, free sources, web fallbacks
     │   └── glossary-zh-en.md         # Chinese market jargon → meaning
     └── scripts/
         ├── forward_valuation.py      # EPS × P/E band → low/mid/high + calendar read

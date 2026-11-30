@@ -3,7 +3,7 @@ name: us-equity-research
 description: US stock & market analysis - daily market read, CTA/options/hedge-fund flows, technical levels, forward-PE valuation, earnings previews/reviews and rule-based buy/trim plans.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: Reece Miao
   homepage: https://github.com/reecemiao/us-equity-research
 ---
@@ -16,7 +16,7 @@ The method was distilled from ~300 consecutive daily US-market analyses (Aug 202
 
 ## Non-negotiable rules
 
-1. **Fresh data first.** Before stating any price, level, EPS, consensus, flow number or macro print, fetch it (web search / data tools / user-supplied data). Stamp every number with its date ("SPX 6,910 close, 2026-11-20"). If you cannot get a number, say so and show the method with placeholders. Never fill numbers from memory.
+1. **Fresh data first.** Before stating any price, level, EPS, consensus, flow number or macro print, fetch it. Use the Interactive Brokers (IBKR) connector for market data and the Financial Datasets connector for fundamentals, guidance and macro prints when they are available, then web search for what they lack (`data-sources.md` maps every input to its call and fallback), or user-supplied data. Stamp every number with its date ("SPX 6,910 close, 2026-11-20"). If you cannot get a number, say so and show the method with placeholders. Never fill numbers from memory.
 2. **Conditional, probabilistic language only.** Write "if X closes below Y, the next zone is Z", not "it will fall to Z". Levels have no time dimension; "large probability" means roughly the 68% (1-sigma) band. Nobody is 100%: anyone claiming certainty is wrong.
 3. **Four lenses, kept separate.** Flows/positioning drive the short term; earnings and forward EPS drive the long term; technicals decide execution; macro and sentiment set the regime. "短期看资金，长期看基本面" (short term follows money, long term follows fundamentals). Say which lens each conclusion comes from.
 4. **Open/close rule.** A breakout or breakdown counts only on the closing price or the next session's opening price. Intraday, pre-market and after-hours prints do not count ("差一分钱也是没过"). Exception: systematic triggers (CTA, gamma, collar strikes) fire intraday.
@@ -36,7 +36,7 @@ The method was distilled from ~300 consecutive daily US-market analyses (Aug 202
 | Sector/theme (AI capex, semis vs software, memory, credit) | F. Theme | `sector-theme-playbooks.md`, `valuation-earnings.md` |
 | Chinese-language request or Chinese jargon | Any | `glossary-zh-en.md` (answer in Chinese using these terms) |
 
-`case-studies.md` holds dated worked examples for every workflow; `heuristics.md` holds the decision maxims. Helper scripts: `scripts/forward_valuation.py` (valuation band) and `scripts/position_plan.py` (R/R, tranches, implied move).
+`data-sources.md` says where each number comes from (load it before fetching data in any workflow). `case-studies.md` holds dated worked examples for every workflow; `heuristics.md` holds the decision maxims. Helper scripts: `scripts/forward_valuation.py` (valuation band) and `scripts/position_plan.py` (R/R, tranches, implied move).
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "us-equity-research",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "US equity research and market analysis: a daily market-structure workflow (macro, index levels, CTA/options/positioning flows, breadth), sector and single-stock technical levels, earnings previews/reviews, and rule-based position plans.",
   "author": { "name": "Reece Miao", "url": "https://github.com/reecemiao" },
   "homepage": "https://github.com/reecemiao/us-equity-research",
