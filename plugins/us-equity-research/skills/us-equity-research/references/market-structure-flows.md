@@ -47,8 +47,20 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - VIX measures SPX, not NDX: low VIX while QQQ/IWM fall means SPX risk hasn't been released.
 - **VIX and SPX rising together** = call-driven speculative melt-up (rubber band tightening). VIX drifting to higher highs regardless of direction = institutions buying protection into rallies.
 - 0DTE options suppress realised vol and distort VIX. Retail should never trade VIX products.
-- **MOVE** (bond vol) breaking out is a yellow light for equities.
+- **MOVE** (bond vol) breaking out is a yellow light for equities. *Oct 2026: MOVE broke its downtrend while VIX stayed calm and SPX rose ("split pricing": bonds priced supply and term premium, equities priced EPS revisions); the damage showed in RSP and small caps instead.*
 - **Melt-up condition:** dip-buying persists while SPX realised vol stays ≤ ~15% (daily moves < 1%). One −1% day breaks the structure.
+
+**VIX term structure (VIX期限结构)** sets *position size*, not direction. Ratio = VIX ÷ VIX3M (spot indices, not futures). Below 1 = contango (normal ~70–80% of the time); above 1 = inversion (倒挂).
+
+| Regime | Reading / action |
+|---|---|
+| VIX < 16 and ratio < 0.9 | Calm: hold normal size; hedges are cheap (~3-month OTM puts on big winners), or rotate part of growth profits into quality |
+| VIX 16–22, ratio 0.9–1.0 | No heavy, full or leveraged chasing |
+| Ratio just > 1 with VIX jumping > 25 | Cut high beta, small caps, junk credit |
+| Ratio > 1 for ≥ 3 weeks | Plan for a ≥ 5–10% SPX correction; bottom-fish only on strong patterns at major levels |
+| Ratio > 1.1, then back < 1.0 as price stabilises | Add in tranches |
+
+- Inversion is coincident, not a warning: *2013–2026, 23 of 28 full inversions came after SPX was already −5%, and only 7 saw another −5% within 30 days; since 2009, buying after the inversion resolves beat buying at the first inversion (cited 2026-09-27, sample as stated).* Use it as a tone setter, never as a sole trigger.
 
 ## 5. Hedge-fund leverage (GS / JPM / UBS prime brokerage)
 
@@ -66,7 +78,8 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - **Buybacks:** blackout from roughly two weeks before quarter-end until earnings; peak windows after earnings. Buybacks mostly cushion declines (托盘) and rarely chase. Judge by size relative to market cap. *2026 authorisations were a record (~$1.3tn).*
 - **Mutual funds:** ~95% household money ("steady retail"); October fiscal-year-end selling; heavy Oct–Jan buying.
 - **Net equity supply:** big IPO clusters and mega-cap equity raises (positive net supply) historically coincide with turbulent peaks (2000, 2009, 2020–21). Track lockup calendars.
-- **Index inclusion:** passive buying happens at the open; chasing is late. True price shows once passive buying is done.
+- **Index inclusion:** passive buying happens at the open; chasing is late. True price shows once passive buying is done. For mega-IPOs, size the passive dollars (weight × index AUM) against the tradeable float; passive money is slow and staggered, so it can't absorb a pumped float (see the IPO playbook in `sector-theme-playbooks.md`).
+- **Mandate rotation:** funds with minimum equity allocations hide in defensives (staples, MCD, KO, WMT) and use health care as a "bridge" (过桥) during tech sell-offs. That is relative-performance management, not fundamentals, and it reverses when tech stabilises. Retail's defence is cash.
 
 ## 7. Retail
 
@@ -83,6 +96,7 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - >20 new 52-week lows during a bull market has historically meant weak 3–6 month forward returns.
 - **Correlation collapse** (implied correlation near record lows, equal-weight vs cap-weight correlation at a record low) means a stock-picker's market where concentration breeds fragility. Correlation snapping back toward 1 = de-grossing, with no safe havens; cash is the only defence.
 - Mega-cap tug-of-war: two giants moving opposite each other cancel at index level; both up = takeoff; both down = squat.
+- **Concentration masks damage:** with the top 10 ≈ 40% of SPX (highest since 1965, vs ~26% in 2000; Oct 2026), the index behaves like an ETF of a few dozen giants. Watch RSP and IWM for the pain the index hides (*RSP −6.8% from its August high while SPX sat near its high, 2026-10-03*).
 
 ## 9. Short interest & squeezes (嘎空 / 轧空)
 
@@ -109,6 +123,7 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - SPX averages one ≥10% drawdown and 3–5 ≥5% dips per year; 20% = bear market. QQQ beta to SPX ≈ 1.2–1.5.
 - September is the worst month on average; October and February are the most volatile; Oct ~26–27 is the average seasonal low; November is the best month on average; Santa rally (last 5 + first 2 sessions) is up ~77% of the time; first half of July is historically strong; late March/early April often marks a low.
 - Midterm years: volatility rises into the vote; post-midterm 6–12 month returns have historically been positive.
+- Midterm-year October is especially volatile (*2026: a calm first half, then sharp moves in the last two weeks*); a pre-Thanksgiving rebound is common.
 - Use statistics as context and say the sample size. Quants trade them, so they are reflexive, not 刻舟求剑.
 
 ## 13. Surveys & sentiment

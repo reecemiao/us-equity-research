@@ -16,6 +16,8 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **抛物线上涨从不优雅结束**: parabolic rallies never end gracefully.
 - **树再高也长不到天上去**: trees don't grow to the sky.
 - **风水轮流转 / 打一枪换一个地方**: leadership rotates; idle money hits and runs between sectors.
+- **你和机构的"防御"不一样**: institutions defend with defensive stocks (mandates); retail defends with cash.
+- **怎么炒上去的是散户，怎么砸下来的也是散户**: in a low-float IPO, retail pumps it and retail dumps it.
 
 ## Valuation & fundamentals
 - **股市炒的是前瞻预期**: the market trades forward expectations (6–12 months).
@@ -27,6 +29,12 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **不是不好，是不够好**: good, but not good enough for the valuation.
 - **AI只能成功不能失败**: when one engine carries GDP and EPS growth, everyone is forced to keep spending (骑虎难下), which concentrates risk.
 - **即便看好一家公司，也不代表任何价格都是价值投资**: liking a company doesn't make every price a value buy.
+- **EPS是大梁**: forward EPS is the main beam; while it stands, drops are swings in the multiple.
+- **估值不是催化剂，泡沫靠叙事来维持**: valuation isn't a catalyst; bubbles run on narrative.
+- **做强不做弱 / 选择简单的**: trade the sectors with the strongest next-year growth, and prefer growth that is simple to forecast.
+- **做大不做小 / 大鱼吃小鱼**: in a duopoly, back the bigger, more mature player.
+- **每次财报像过鬼门关**: every report is a gate for a richly valued grower.
+- **卖方卖瓜说瓜甜**: the seller always says the melon is sweet; haircut sell-side optimism.
 
 ## Technicals
 - **差一分钱也是没过**: a level is cleared only on the close or open.
@@ -36,6 +44,8 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **一根阳线打消怀疑，两根阳线改变信仰，第三根制造恐慌追涨**: one green candle dispels doubt, two change beliefs, the third triggers panic chasing.
 - **凡是交易一定会留下痕迹**: trades leave traces; use levels and volume, not narratives.
 - **给出位置不代表一定到**: giving a level doesn't mean price will get there.
+- **单条件判断**: one matching no-buy veto is enough; don't stack "but if also…".
+- **市场本无路，走的人多了就成了路**: technicals work because enough money trades them, so only where institutions participate.
 
 ## Risk & process
 - **计划你的交易，交易你的计划**: plan your trade, trade your plan.
@@ -53,3 +63,11 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **像熊一样思考，像牛一样投资** (Howard Marks): build exposure that survives a reversal.
 - **技术和基本面是术；理念、心态、纪律是道**: technique vs the way; the way matters more.
 - **能预测100%涨跌的只有骗子和算命的**: only scammers and fortune-tellers predict with 100% certainty; speak in conditional probabilities.
+- **踏空是幻觉，本金才是真实的 / 人生何处不踏空**: missing out is an illusion, principal is real; everyone misses something.
+- **就算猜对了方向，你能扛得住振幅吗**: even if right on direction, can you bear the swing?
+- **永远不要期待满仓买在最低点**: never expect to be fully loaded at the low; a 30–50% fill is success.
+- **系统化，明确规则，减少临时决策**: systematise, set explicit rules, cut ad-hoc decisions.
+- **判断太早和等到太晚是同一个问题**: judging too early and acting too late are the same error; until confirmed, don't act.
+- **没出现的时候不要吓自己，出现的时候不要害自己**: don't scare yourself before a risk appears; don't hurt yourself by dithering when it does.
+- **牛市很容易亏钱**: bull markets are where people lose money, because they relax.
+- **一年赚三倍很容易，三年赚一倍很难**: tripling in a year is easy, doubling in three is hard; fast gains are easily given back.

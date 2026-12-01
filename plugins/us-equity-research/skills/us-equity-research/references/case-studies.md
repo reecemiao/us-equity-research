@@ -92,3 +92,22 @@ Worked examples showing the method end to end. **All prices and levels are histo
 ### 19. Credit, not demand (AI drawdown, Oct–Nov 2026)
 - **Evidence:** no AI IG issuance for weeks, chip-collateral debt windows shut, a neocloud's CDS above 1,000bp, META equity plus ATM, hyperscaler Q3 combined FCF negative. At the same time MSFT sold a AAA 40-year bond 4.6× covered at +86bp.
 - **Framework:** sort tech into four buckets (shovel sellers / externally financed data centres / hyperscalers / non-AI havens). Buy only high-credit names priced at or below the 1-year forward band. "The market says no to risky borrowers, not to AI."
+
+### 20. Rates up, index up: a red line that stopped working (SPX, Sep–Oct 2026)
+- **Data (2026-10-03):** 10y 5.27% (highest since 2007), 10y TIPS ~2.8%, MOVE breaking its downtrend, ERP < 1%, Brent ~$102. Yet SPX closed 7,722, near its 7,816 high, while RSP was −6.8% from its August high.
+- **Diagnosis:** the yield rise was mostly real yield; AI-led EPS upgrades outran multiple compression; the top 10 were ~40% of SPX and cash-rich. The rate damage showed in RSP, small caps, REITs and utilities, not the index.
+- **Changed rule:** 5% on the 10y stopped being an index-level red line. The new index danger zone was 5.5–6% held for 2–3 months, or TIPS > 3%. The first hard test moved to fundamentals: the Jan–Feb 2027 capex guidance against the ~$1.1tn consensus.
+- **Lesson:** when a classic threshold fails, find which channel (EPS or P/E) is absorbing the shock, and watch the parts of the market that don't have the offset.
+
+### 21. "A P/E event, not an EPS event" (SPX, Nov 2026)
+- **Setup:** after Q3 reports, 2026 EPS was raised to ~340 (+29.6%) and 2027 to ~405 (+19.1%), ex investment gains. 18–22× gave a 2027 band of ~7,290–8,910 (mid ~8,100). SPX fell to the 6,900s on 2026-11-20 and was ~7,200 a week later.
+- **Read:** price at the band floor with EPS still rising meant the multiple had compressed to ~18×. A 13–14× floor would need 2027 growth cut to single digits, which had not happened. The revision count across Q3 reporting weeks stayed net positive (only the small final batch was even), and sector leadership (IT, Health Care, Retail) was intact.
+- **Plan by investor:** excess-return index buyers scale in (≈20% of the plan around 7,200 in split orders, more at 6,800–6,900, a reserve for a 6,500–6,700 "golden pit"); DCA ignores levels; pattern-readers wait for a stop pattern. Exit triggers: actual SPX EPS cuts, or 2027 capex guidance below ~$1.1tn.
+- **Lesson:** separate the multiple from the earnings; buy P/E compression with tranches, and exit on EPS evidence, not on price.
+
+### 22. Pricing an IPO from the growth it implies (ANT, Nov 2026)
+- **Inputs:** a $70–78 range, 18.0bn fully diluted shares (13.09bn at listing), ~$81bn revenue run-rate. On the full count that is ~17× forward P/S, not the ~12–13× the listing count suggests.
+- **Implied growth:** ~17× P/S priced roughly 40–50% 2027 revenue growth. The ladder: ≥ 50% → $100–120; 40–50% → $70–80; 35–40% → ~$68 (below issue); 20–30% → $50–60; < 20% → at least halve. The bank high case (~70% CAGR) was given < 5% probability. Reference: > 30%-growth tech traded at a median ~12–16× P/S.
+- **Supply and demand:** day-1 float 6.3–8.7%, ~23 lockup release points in year one, ~20% retail allocation (weak institutional appetite), SOX already in a bear market.
+- **Monitoring:** two KPIs each quarter, revenue growth (> 40%) and operating margin (from ~15% toward > 35%). No technical levels for a year.
+- **Lesson:** the price is a growth forecast; translate it, decide which rung you believe, and let the lockup calendar set the timing.

@@ -109,7 +109,7 @@ Every push to `main` also runs **Validate** (manifest JSON, version agreement, 2
 
 ## Provenance
 
-The method was distilled from structured study notes covering ~300 consecutive episodes (Aug 2025 – Nov 2026) of a Chinese-language daily US-market commentary series (视野环球财经). It is an independent, paraphrased synthesis of analytical methods; it contains no transcript text and is not affiliated with or endorsed by the original creator. All dated figures in `references/` are historical examples, never current levels.
+The method was distilled from structured study notes covering ~320 episodes (Aug 2025 – Nov 2026) of a Chinese-language daily and weekly US-market commentary series (视野环球财经). It is an independent, paraphrased synthesis of analytical methods; it contains no transcript text and is not affiliated with or endorsed by the original creator. All dated figures in `references/` are historical examples, never current levels.
 
 ## Disclaimer
 

@@ -25,7 +25,7 @@ Rule 1 says fetch before you state a number. When the IBKR connector is availabl
 | NYSE advance/decline | snapshot | AD-NYSE (IND) | often REJECT without a subscription, so use the sector count instead |
 | Levels, trend state, RSI, MAs | history | daily bars: `period=ONE_YEAR`; weekly: `step=ONE_WEEK, period=FIVE_YEARS` | compute MAs and RSI in code from closes |
 | 52-week / 26-week / 13-week range | snapshot | `misc_statistics` | |
-| VIX band and term structure | snapshot | VIX, VIX9D, VIX3M (IND, CBOE); VIX futures via `search_futures` | contango vs backwardation |
+| VIX band and term structure | snapshot | VIX, VIX9D, VIX3M (IND, CBOE); VIX futures via `search_futures` | contango vs backwardation; compute the VIX ÷ VIX3M ratio for the regime table in `market-structure-flows.md` §4 |
 | Implied move (68% band) | snapshot | underlying `implied_vol_underlying` → `daily_iv`; or the ATM straddle | `position_plan.py implied --price P --iv IV --days D`, or `--straddle S` |
 | Call/put walls, gamma strikes, collar check | `get_option_parameters` → `get_option_data` (bounded strikes) → snapshot `option_open_interest` | SPX/SPY or the stock, at the relevant expiry | biggest OI strikes near spot; check against the reported JPM collar strikes |
 | IV rank / richness | snapshot | `implied_volatility_percentile`, `historical_vol` | IV vs 30-day realised |
@@ -65,12 +65,16 @@ Rule 1 says fetch before you state a number. When the IBKR connector is availabl
 | Credit spreads | FRED CSV: `https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2` (HY OAS); `BAMLC0A0CM` (IG OAS) | daily, one-day lag |
 | Futures positioning by trader type | CFTC Traders in Financial Futures: `https://www.cftc.gov/dea/futures/financial_lf.htm` | weekly (Tuesday data, released Friday). Leveraged-fund and asset-manager longs/shorts in ES, NQ, ZN. A proxy for HF/CTA positioning, not trigger levels |
 | Filings | SEC EDGAR | primary evidence; Financial Datasets links to it |
+| VIX / VIX3M history | Cboe index data pages (daily history downloads) | for how long the term-structure ratio has been above 1 |
+| Single-stock EPS revision trend | Yahoo Finance quote → Analysis tab | consensus EPS now vs 7/30/60/90 days ago and the count of up/down revisions; adjusted (non-GAAP) basis |
+| Index forward EPS, forward operating margin, Mag-7 vs the 493 | Yardeni Research free chart books | for turns in forward EPS and margins |
+| SPX EPS growth, forward P/E, guidance counts | FactSet *Earnings Insight* (free weekly PDF) | weekly; read the front-page summary |
 
 ## Gaps, and where to go instead
 
 These are in neither connector. Use web search, name the source type and date it:
 
-- **Forward FY EPS consensus** (current and next fiscal year) for `forward_valuation.py`: IBKR earnings insights carry quarterly estimates only and Financial Datasets has no estimates tool. Search for "<ticker> FY<yy> EPS consensus" and cite the provider and date. Sanity-check it against the latest guidance and TTM EPS from `get_financial_metrics`.
+- **Forward FY EPS consensus** (current and next fiscal year) for `forward_valuation.py`: IBKR earnings insights carry quarterly estimates only and Financial Datasets has no estimates tool. Search for "<ticker> FY<yy> EPS consensus" (the Yahoo Analysis tab above shows it with its revision trend) and cite the provider and date. Sanity-check it against the latest guidance and TTM EPS from `get_financial_metrics`. Aggregators differ; cross-check two before calling a revision trend.
 - **Systematic flows and positioning**: CTA trigger levels and flow tables, hedge-fund gross/net leverage percentiles, JPM collar strikes, JPM tactical desk, pension rebalancing estimates, buyback window. These come from sell-side and prime-brokerage notes that reach the public through news coverage. IBKR option OI can cross-check strike levels; CFTC TFF shows the direction of leveraged-fund positioning.
 - **Macro consensus** (what CPI, payrolls, ISM… were expected to print): the economic calendar. The actual prints come from `get_macro_data`; ISM is in neither connector.
 - **Fed meeting probabilities as published**: CME FedWatch (or derive them from ZQ futures, above).

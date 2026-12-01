@@ -3,7 +3,7 @@ name: us-equity-research
 description: US stock & market analysis - daily market read, CTA/options/hedge-fund flows, technical levels, forward-PE valuation, earnings previews/reviews and rule-based buy/trim plans.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   author: Reece Miao
   homepage: https://github.com/reecemiao/us-equity-research
 ---
@@ -12,7 +12,7 @@ metadata:
 
 A complete working method for analysing US equities the way a disciplined, data-driven daily market commentator does: read the tape, map the flows, value the business, draw the levels, then write a conditional plan for each type of investor.
 
-The method was distilled from ~300 consecutive daily US-market analyses (Aug 2025 – Nov 2026) covering a full cycle: melt-ups, a tariff shock, an oil/war shock, an AI-software stampede, a semis bubble and an AI-credit drawdown. The **method is durable; every number in the reference files is a dated historical example, never a current level.**
+The method was distilled from ~300 consecutive daily US-market analyses plus weekly deep-dives on valuation tables, process and themes (Aug 2025 – Nov 2026), covering a full cycle: melt-ups, a tariff shock, an oil/war shock, an AI-software stampede, a semis bubble and an AI-credit drawdown. The **method is durable; every number in the reference files is a dated historical example, never a current level.**
 
 ## Non-negotiable rules
 
@@ -22,7 +22,7 @@ The method was distilled from ~300 consecutive daily US-market analyses (Aug 202
 4. **Open/close rule.** A breakout or breakdown counts only on the closing price or the next session's opening price. Intraday, pre-market and after-hours prints do not count ("差一分钱也是没过"). Exception: systematic triggers (CTA, gamma, collar strikes) fire intraday.
 5. **Advice is segmented by investor type.** Index/DCA holders never time. Excess-return seekers (超额收益) buy pullbacks to planned zones. Swing traders need a stop and R/R. Existing holders differ by position size and cost basis (none / light / heavy).
 6. **Watch actions, not words.** Fed, politicians, CEOs and media are judged by what money does: yields, oil, CDS, positioning, price at key levels.
-7. **Guardrails.** Educational analysis, not personalised investment advice; say so once. Default stance: do not recommend shorting US stocks, naked short options, single-leg option gambling, buy-and-hold leveraged ETFs, or trading VIX products. Never gamble on earnings.
+7. **Guardrails.** Educational analysis, not personalised investment advice; say so once. Default stance: do not recommend shorting US stocks, naked short options (cash-secured puts at a planned entry and covered calls are the exceptions; see `position-risk-rules.md`), single-leg option gambling, buy-and-hold leveraged ETFs, or trading VIX products. Never gamble on earnings.
 
 ## Choose the workflow
 
@@ -33,7 +33,8 @@ The method was distilled from ~300 consecutive daily US-market analyses (Aug 202
 | Earnings preview or post-earnings review | C. Earnings | `valuation-earnings.md`, `market-structure-flows.md` (implied move) |
 | Build or adjust a position / portfolio plan, stop-loss, hedge | D. Position plan | `position-risk-rules.md` |
 | Macro or geopolitical shock (rates, oil, tariffs, war, credit event) | E. Shock playbook | `macro-playbook.md`, `market-structure-flows.md`, `case-studies.md` |
-| Sector/theme (AI capex, semis vs software, memory, credit) | F. Theme | `sector-theme-playbooks.md`, `valuation-earnings.md` |
+| Sector/theme (AI capex, semis vs software, memory, credit), IPO or new listing | F. Theme | `sector-theme-playbooks.md`, `valuation-earnings.md` |
+| Earnings-season valuation sweep, sector EPS ranking, S&P 500 fair range | G. Quarterly refresh | `valuation-earnings.md` |
 | Chinese-language request or Chinese jargon | Any | `glossary-zh-en.md` (answer in Chinese using these terms) |
 
 `data-sources.md` says where each number comes from (load it before fetching data in any workflow). `case-studies.md` holds dated worked examples for every workflow; `heuristics.md` holds the decision maxims. Helper scripts: `scripts/forward_valuation.py` (valuation band) and `scripts/position_plan.py` (R/R, tranches, implied move).
@@ -46,7 +47,7 @@ Gather fresh data, then cover these in this order:
 
 1. **Tape & breadth.** The four indices (SPX, NDX, Dow, Russell 2000) and which led. S&P 500 advancers vs decliners, sectors up out of 11, RSP (equal-weight) vs SPX, SOX constituents up out of 30, volume vs average. Decide **rotation vs liquidation**: index down with breadth up is rotation (腾笼换鸟); everything down for several days, cyclicals and defensives included, is de-risking (共振下跌). Judge market mood on the **S&P 500, not the Nasdaq**.
 2. **Macro driver of the day.** Data: actual vs consensus vs prior, then the components that matter, then the Fed implication via money-market pricing. Plus 10y/30y yields, oil (Brent), dollar, and any policy headline (judged by price reaction).
-3. **Flows & positioning** (when new data exists): CTA trigger levels and scenario flows, dealer gamma / opex, hedge-fund gross/net leverage percentiles, retail and leveraged-ETF flows, buyback window, pension/month-end rebalancing, VIX band, options skew, seasonality. See `market-structure-flows.md` for how each is read.
+3. **Flows & positioning** (when new data exists): CTA trigger levels and scenario flows, dealer gamma / opex, hedge-fund gross/net leverage percentiles, retail and leveraged-ETF flows, buyback window, pension/month-end rebalancing, VIX band and VIX/VIX3M term structure (sets sizing tone), options skew, seasonality. See `market-structure-flows.md` for how each is read.
 4. **Index & sector levels.** SPY, QQQ, IWM, SOXX/SMH, IGV and relevant sector ETFs: graded support/resistance zones, the bearish trigger, the reversal trigger. Use the "破X看Y；过X看Z" grammar (break X → look to Y; clear X → look to Z).
 5. **Single stocks with news** (Workflow B in brief).
 6. **Scenarios and plan.** Two or three conditional paths with their triggers, what each investor type does, and the next catalysts (data, Fed, earnings, opex, IPOs/lockups).
@@ -68,8 +69,8 @@ Next catalysts: …
 ## B. Single-stock analysis
 
 1. **What changed:** news, guidance, sell-side actions (treat upgrades/PT changes as flow catalysts, not valuation).
-2. **Forward valuation band (前瞻估值).** Forward EPS for the current and next fiscal year × a P/E range → low / mid / high price. Choose the multiple by growth regime and the stock's own history, and haircut it when growth is decelerating. Run `python scripts/forward_valuation.py`. Rules in `valuation-earnings.md`.
-3. **Calendar rule (自然历).** The market prices 6–12 months ahead. Compare price with the *next* fiscal-year band. Above the next-year upper bound = "pricing a year early" (don't chase; overvaluation is corrected by price or by time). Below the band with no growth = possible value trap.
+2. **Forward valuation band (前瞻估值).** Forward EPS for the current and next fiscal year × a P/E range → low / mid / high price. Choose the multiple by growth regime and the stock's own history, and haircut it when growth is decelerating. Run `python scripts/forward_valuation.py`. Check the EPS revision path (last 4–5 snapshots) and whether next-FY EPS is below the current FY (decline-type: skip even when cheap, unless a one-off inflates the current year). Rules in `valuation-earnings.md`.
+3. **Calendar rule (自然历).** The market prices 6–12 months ahead. Compare price with the *next* fiscal-year band. Above the next-year upper bound = "pricing a year early" (don't chase; overvaluation is corrected by price or by time). Below the band with no growth = possible value trap. Mid-year, pro-rate between the two bands by calendar month.
 4. **Technical map.** Graded zones from where volume traded, trapped supply above, air pockets, the 100/200-DMA, RSI state (overbought / divergence needing repair), last pattern (stall, stop-decline, island, engulfing). Classify the state: **right side (uptrend)**, **range**, **breakdown → rebounds are resistance (反弹对待)**, or **reversal confirmed**.
 5. **Flows/options.** Implied move to the nearest expiry, call/put walls, short interest, retail crowding.
 6. **Verdict & plan** by holder type, with explicit levels, sizes and invalidation (Workflow D).
@@ -99,10 +100,12 @@ Key interpretation rules: a stock already at the top of its band needs a big rai
 Write the plan **before** the price arrives, and execute mechanically:
 
 - Pre-announced zones (计划内加仓/减仓), 2–3 tranches, least size at "aggressive" levels and most at "long-line" levels; keep a reserve for the next strong zone.
-- An add needs **both** price inside the zone **and** a valid stop-decline pattern (or a confirmed right-side breakout then a pullback). If a zone breaks on the close, skip it and wait for the next strong zone (don't catch falling knives).
+- An add needs **both** price inside the zone **and** a valid stop-decline pattern (or a confirmed right-side breakout then a pullback). If a zone breaks on the close, skip it and wait for the next strong zone (don't catch falling knives). Index buyers who can't read patterns may instead split resting orders across strong index zones (changed 2026-11); single stocks still need the pattern.
+- Run the no-buy veto list (`technical-rules.md` §10) before every entry: one matching veto means no entry.
 - Single stock ≤ 10% normal, **15% absolute cap**; also cap same-theme clusters.
 - Risk red line: once a planned allocation is built, a floating loss of ~25% of it (never beyond ~30%) means cut, whatever the valuation. Swing trades use tighter structural stops (8–10%).
-- Swing trades need R/R ≥ 2:1, computed before entry; ~1:1 means pass.
+- Swing trades need R/R ≥ 2:1, computed before entry; ~1:1 means pass, except for a documented high-win-rate setup (`technical-rules.md` §11), where 1:1 is the floor (changed 2026-09).
+- Size for the swing, not just the valuation: can the position take another −30–40%? A wide stop means a small size.
 - Trimming is cost control, not bearishness; roll (trim high / rebuy low) to cut cost basis.
 - Thesis or governance break → exit regardless of price. Busted speculation never becomes a "value investment".
 - Cash (T-bills / money-market) is the real defence; reduce size rather than hunting "defensive stocks".
@@ -120,7 +123,15 @@ Use `python scripts/position_plan.py` for R/R, tranche weights and implied range
 
 ## F. Theme & sector analysis
 
-Follow the money chain (who pays, who receives, who finances), the **growth rate** of spending rather than its level, and credit as the leading indicator. Use the playbooks in `sector-theme-playbooks.md` (AI capex chain, semis vs software seesaw, memory cycles, neoclouds and circular financing, hyperscaler monetization checkpoints, consumer, financials, IPO and lockup supply).
+Follow the money chain (who pays, who receives, who finances), the **growth rate** of spending rather than its level, and credit as the leading indicator. Use the playbooks in `sector-theme-playbooks.md` (AI capex chain, semis vs software seesaw, memory cycles, neoclouds and circular financing, hyperscaler monetization checkpoints, consumer, financials, IPO teardown and lockup supply, theme teardowns).
+
+---
+
+## G. Quarterly refresh (earnings season)
+
+1. **Weekly, during the season:** a valuation table for that week's reporters: current- and next-FY bands, price colour (below band / inside / above), the EPS revision path, the nearest strong supports. Head it with the revision count (estimates raised vs cut) as a breadth gauge. Walk decline-type names (next-FY EPS below current) first.
+2. **After the biggest index-EPS contributors report:** rank the 13 sectors by current- and next-year EPS growth against the S&P 500 line, compare with last quarter, and favour next year's leaders whose growth is structural (not oil- or base-effect-driven).
+3. **Index fair range:** S&P 500 next-year EPS × the growth-keyed P/E band, then tiered index zones (aggressive / reasonable / long-line) and the risk list that would break the band. Diagnose any sell-off as a P/E event (EPS still rising) or an EPS event (estimates being cut).
 
 ---
 

@@ -29,6 +29,9 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 过X看Y；破X看Z | above X look to Y; break X look to Z |
 | 第一 / 第二目标位 | first / second target |
 | 五五开 / 六四开 / 七三开 | 50:50 / 60:40 / 70:30 odds |
+| 小结构 / 大结构 | small (local) vs big (major) chart structure |
+| 悬空 | price suspended far above its new support (gap breakout, no chip exchange) |
+| 中枢 | pivot / central zone of a range |
 
 ## Patterns & indicators
 | 术语 | Meaning |
@@ -51,6 +54,10 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 200日均(线) / 100日均线 | 200-day / 100-day moving average |
 | 空头排列 | bearish moving-average alignment |
 | 布林带中轨 | Bollinger middle band |
+| 缩量新高 / 放量新高 / 缩量反弹 | low-volume new high / high-volume new high / low-volume rebound |
+| 上升旗形 / W底 / 头肩底 / 颈线 | bull flag / double bottom / inverse head-and-shoulders / neckline |
+| 锤子线 / 分时图 | hammer candle / intraday chart |
+| 坚决不买 / 单条件判断 | hard no-buy veto / one matching condition is enough |
 
 ## Flows & positioning
 | 术语 | Meaning |
@@ -79,6 +86,12 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 小作文 / 鬼故事 | rumour piece / scary narrative |
 | 蟑螂 | hidden credit losses |
 | 金丝雀 / 风向标 | canary / bellwether |
+| VIX期限结构 / 升水 / 贴水(倒挂) / 解除倒挂 | VIX term structure (VIX ÷ VIX3M) / contango / backwardation (inversion) / inversion resolved |
+| 股权风险溢价 (ERP) / 脱敏 | equity risk premium / desensitised (no longer reacting to a usual driver) |
+| 过桥 | parking money in a sector temporarily (health care in a tech sell-off) |
+| 带血的筹码 | distressed shares dumped by a blown-up fund |
+| 泥沙俱下 | indiscriminate sell-off |
+| 交投热情 | trading activity / turnover (drives brokers and exchanges) |
 
 ## Valuation & fundamentals
 | 术语 | Meaning |
@@ -103,6 +116,21 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 表外 / SPV / 售后回租 | off-balance-sheet / special-purpose vehicle / sale-leaseback |
 | PPT公司 / 画饼 / 炒空气 | story-only company / big promises / trading air |
 | 不套人的股票 / 存股票 | stocks that don't trap long-term holders / accumulate-and-hold |
+| 前瞻估值表 / 标红 / 标蓝 / 标粗 | weekly forward-valuation table / above the current-FY band / below it / next-FY EPS below current FY |
+| 衰退型 / 衰退预期 | decline-type: next-FY EPS below the current FY (peak earnings) |
+| X涨Y降 / 上调 / 下调 / 拐头 | revision count (X raised, Y cut) / raised / cut / trend turning |
+| 大梁 / 大腿 | the "main beam" (forward EPS holding up the market) / the sector carrying index EPS |
+| 外因 / 内因 | external drivers (rates, credit, geopolitics) vs EPS and P/E |
+| 事件驱动型 / 低基数 | event-driven (not structural) estimate change / low-base growth |
+| 打样 | a stock that shows peers what happens on a miss |
+| 市销率 (PS) / 五年复合增长 | price-to-sales / 5-year revenue CAGR used to pick a P/S |
+| AI增长门槛 | the AI revenue-growth hurdle capex must clear |
+| 完全稀释股本 / 绿鞋 / 破发 | fully diluted share count / greenshoe / trading below the IPO price |
+| 禁售 / 解禁 / 点射 | lockup / unlock / staged unlocks ("burst fire") |
+| 可寻市场总量 (TAM) / 可获得市场 (SOM) / 分部估值 | total addressable vs obtainable market / sum-of-the-parts |
+| 计算承诺 | take-or-pay compute purchase commitments |
+| 核电外壳的公共事业 | a utility in a nuclear shell (power producers) |
+| 拖字诀 | delay tactic (e.g. sale-leasebacks deferring depreciation) |
 
 ## Position & risk
 | 术语 | Meaning |
@@ -125,6 +153,14 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 定投不择时 | DCA doesn't time the market |
 | 私房钱 / 风险投资仓 | money you can afford to lose / venture bucket |
 | 地板空 | shorting at a support floor (don't) |
+| 压舱石 | ballast: the reserved last tranche |
+| 长线仓位 / 波段仓位 | core shares vs swing shares |
+| 越涨越卖 / 分批止盈 | sell progressively into strength / take profits in batches |
+| 振幅 | swing amplitude to size for |
+| 中性持仓 | neutral positioning under uncertainty |
+| 没有缘分 / 无缘 | "no affinity": drop a stock that keeps stopping you out, or accept a missed build |
+| 做强不做弱 / 做大不做小 | trade strong sectors / back the bigger competitor |
+| 完美风暴 / 洗洗睡 | the perfect-storm exit condition / give up and exit everything |
 | 薅羊毛 | collecting option premium (sell puts) |
 | 摔杯(为号) | "smash the cup": exit the whole AI trade, reserved for fundamental falsification |
 | 波斯拉 | TSLA as a pure swing (波段) stock |

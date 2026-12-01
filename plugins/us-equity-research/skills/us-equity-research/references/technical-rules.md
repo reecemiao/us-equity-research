@@ -17,6 +17,8 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - Split wide zones into upper and lower halves. Losing the upper half means more than half the chips are trapped and the odds of breaking the lower edge rise.
 - List levels one by one and never skip ("千万不要跳着看").
 - **Where valuation and technical zones overlap = best zone.**
+- **Technicals need institutional participation.** They are self-reinforcing statistics ("市场本无路，走的人多了就成了路"), so they work best above ~$20bn market cap; ~$10bn is the floor and < $5bn is unreliable; OTC or promoted names are invalid (2026-09).
+- **Small vs big structure:** breaking a small downtrend line, box top or small W-bottom inside a reasonable valuation zone justifies only a small add; the big structure overhead still decides the trend.
 - **Untested ranges:** give no levels for stocks listed less than ~1 year (no chip exchange). Supports older than ~5–12 years are weak because the holders are gone. Vertical rallies leave air pockets (真空地带, "大马路平趟") with nothing to stop a fall.
 - **Trapped supply (套牢盘):** estimate how many months of heavy volume sit above the price. Long, heavy ranges that break down become resistance for months; former longs become swing voters at their breakeven.
 
@@ -60,7 +62,7 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 
 ## 5. Indicators
 
-- **RSI:** overbought is a "don't chase" signal, not a sell signal (overbought can stay overbought). Look for a stall pattern before trimming.
+- **RSI:** overbought is a "don't chase" signal, not a sell signal (overbought can stay overbought). Look for a stall pattern before trimming. Settings (2026-09): show RSI(6) and RSI(24) only; RSI(6) > 80 = overbought, > 90 = severe (never buy); RSI(6) < 20 = oversold; divergences and repairs are read on the 6/24 pair.
 - **Bearish divergence (顶背离) must be repaired** by one of two paths: (a) rally harder, become overbought, then pull back; or (b) pull back now without breaking key support, then rally. Markets take the easier path: with no overhead resistance and strong support below, path (a) is likelier. A shrinking-volume pullback to a prior breakout is a "perfect repair" and an entry for the under-positioned. Repair ≠ immediate rally.
 - **Multi-timeframe:** daily overbought with weekly/monthly not overbought = room left. Weekly/monthly overbought or divergence = late-stage trend that must repair on that timeframe (timing unknown). Daily RSI ≈ 20 on an index or sector ETF = rare oversold (bounce likely, not guaranteed).
 - **Moving averages:** the 100-DMA and 200-DMA are quant/institutional buy triggers and the typical correction target. Losing the 200-DMA = consolidation phase. A rising MA catching up to a flat price forces a resolution. Below the 200-DMA is not an entry for a weak sector.
@@ -85,7 +87,8 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 
 ## 8. Risk/reward from levels
 
-- Compute R/R before entry: distance to the structural stop vs distance to the next resistance / range top. ≥ 2:1 = good; ~1:1 = no edge, pass; < 1:1 = gambling.
+- Compute R/R before entry: distance to the structural stop vs distance to the next resistance / range top. ≥ 2:1 = good; ~1:1 = no edge, pass; < 1:1 = gambling. Exception (changed 2026-09): a setup from §11 with a ~60–70% hit rate has positive expectancy at 1:1, so 1:1 is its floor; never risk 10 to make 5.
+- If the structural stop is wider than you can bear, wait for price lower in the zone; if it never comes, skip. A wide-range stock (≈20% swings) needs a wide stop, so the size must be very small.
 - Buy near the support edge (small stop) or on the confirmed breakout itself, **not after a bounce** (R/R degrades).
 - Never short the floor: e.g. 6% to the next support vs 10% to resistance is 1:2, a negative expectancy.
 - After the first target is hit, others take profit; swing traders "eat 70–80%, not head to tail".
@@ -96,3 +99,45 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - "Window" logic: a close above X opens the window; a close below Y closes it.
 - Expect "buy the expectation, sell the fact" around scheduled events (deliveries, product days).
 - Keep a separate long-term core and swing book; never turn a failed swing into a long hold.
+
+## 10. No-buy vetoes (坚决不买, 2026-09)
+
+Single-condition rule ("单条件判断"): if **any one** applies, don't buy, and don't argue "but if also…". It excludes low-probability entries; it doesn't find good ones.
+
+**During declines**
+1. The close is a new recent low (a pattern after a gap down that closes at a new low ranks low: wait 1–2 days).
+2. A strong support just broke: the zone is now resistance just overhead with no chip exchange yet.
+3. A major structure just broke (uptrend line, 61.8% of the big leg, M-top / head-and-shoulders / box neckline): a pattern below it is a small structure, worth at most a rebound.
+4. A low-volume rebound (volume below the prior day, or the 5-day volume average turning down).
+5. The stop can't be defined or is beyond your tolerance (exception: a small starter tranche inside a long-term plan).
+6. The stock was in the top ~10% of decliners in its sector ETF the prior session (e.g. top 3 of the 30 SOX names): institutional selling is probably unfinished.
+7. An abnormal high-volume drop 1–2 days before earnings with no news (possible leak).
+8. You were just stopped out of it (no knee-jerk re-buy lower; revenge trading is how small losses become big).
+9. An unfamiliar name that "looks cheap" after a big cumulative decline.
+10. A small cap (< ~$10bn) with social-media heat after a big drop, especially OTC.
+
+**During rallies**
+11. A low-volume new high (a high-volume new high is acceptable).
+12. A gap breakout far above the new support ("悬空", suspended), with no place for a stop.
+13. A breakout that lands at the lower edge of the next strong resistance (option holders take profit there; inverted-V risk).
+14. The stop is beyond tolerance after the run.
+15. Daily RSI(6) > 90.
+16. RSI(6) > 80 with a bearish divergence.
+
+**Always**
+17. Pre-market or after-hours moves on non-earnings news.
+18. Any order in the first 30 minutes after the open.
+
+## 11. High-win-rate buy setups (胜率最高的买点, 2026-09)
+
+Each was put at roughly a 60–70% short-term hit rate (none reaches 80–90%), so it still needs a stop and R/R ≥ 1:1. All assume the §10 vetoes are clear.
+
+1. **Breakout-retest:** a volume breakout above resistance, then a low-volume pullback into the broken zone; buy a stop-decline pattern there or the close of the next high-volume up day.
+2. **Trendline break-retest:** a volume break of a descending trendline, then a low-volume pullback that doesn't close back below the line.
+3. **Bull flag:** a breakout from the flag on volume; the flag must not retrace > 61.8% of the pole.
+4. **Neckline retest:** a W-bottom or inverse head-and-shoulders whose neckline holds on the close, with a pattern or visible intraday buying at the neckline.
+5. **First red day after a long win streak** that touches and holds the nearest short MA (5-day, sometimes 10-day). Invalid if it is a slow multi-day drift. Plan for 1:1.
+6. **Base breakout:** after a decline, a sideways base, a low-volume day, then a high-volume full-body bullish engulfing with short wicks.
+7. **Capitulation hammer:** in a downtrend, a low-volume down day closing at a recent low, then a standard high-volume hammer.
+8. **Sector-led breakout:** the sector ETF breaks out and the constituent breaks its nearest resistance with a high-volume full-body candle (best when the next resistance is far).
+9. **Fibonacci hold:** an uptrend pullback that holds 61.8% on the close, with RSI(6) oversold, a 6/24 bullish divergence and a stop-decline pattern.
