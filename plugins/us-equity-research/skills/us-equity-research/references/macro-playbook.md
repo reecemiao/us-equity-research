@@ -8,7 +8,7 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 - Lines: watch the downtrend line and the prior high, then the 4.5% / 4.65% zones (2026 regime), with **5% as the red line** ("地狱之门"). Beyond it, rating-agency warnings and speculative selling can cascade. Re-derive the lines for the current regime.
 - **Index desensitisation (changed 2026-10).** In Sep–Oct 2026 the 10y broke and held above 5% (5.27% on 2026-10-03) while SPX stayed near its high: the rise was mostly real yield (10y TIPS ~2.8%), AI-led EPS upgrades outran multiple compression, and the index was concentrated in cash-rich mega-caps. So 5% stopped being an *index* red line; the damage showed first in RSP, IWM, REITs and utilities. The index-level danger zone became **the 10y at 5.5–6% for 2–3 months, or 10y TIPS > 3% for months**. Re-test this whenever EPS revisions stall: desensitisation is not an all-clear.
 - **Duration beats spikes.** One bad auction or hot print is not a regime change ("上吊也得喘口气"). Watch whether yields *stay* above the level.
-- Long-end yields rising while cuts are priced = term premium and inflation fear ("资金不会撒谎", money doesn't lie). Decompose into real yield (TIPS) vs inflation compensation.
+- Long-end yields rising while cuts are priced = term premium and inflation fear ("资金不会撒谎", money doesn't lie). Decompose into real yield (TIPS) vs inflation compensation. *After the Sep 2025 cut the 30-year mortgage rate rose*: policy cuts that don't reach mortgage and corporate rates don't help homebuilders or credit-sensitive small caps.
 - **Growth-panic twist:** if the growth engine (AI capex) slows, yields fall *and* growth stocks fall together, and the usual inverse relation breaks.
 - Treasury actions (buybacks, refunding guidance) are "left pocket to right pocket", not QE. They can squeeze bond shorts short-term; they don't change debt dynamics.
 - A stock–bond correlation at extremes (e.g. −0.6 vs a normal +0.2) means stocks are ignoring bonds until yields break a level, then the linkage returns.
@@ -23,6 +23,8 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 - A chair with no forward guidance makes markets more rate-sensitive and raises the term premium.
 - IWM is the gauge for the rate-cut trade (about half of Russell members are loss-making).
 - A Fed can be contradictory ("左右互搏"): hiking on the surface while easing the balance sheet to manage debt.
+- **Independence is a trading factor, not a political question** (2025-12): if money stays invested under political pressure, the market is trading the Fed as independent; if it pulls back and waits, it isn't. Follow the money. The Fed also moves less often than it used to (~89 moves in the 1970s vs 12 in the 2010s), so "on hold with a tug-of-war" is the normal state.
+- Hike odds reappearing in money-market pricing (*May 2026*) hit credit-sensitive names first: fintech lenders and BNPL (unsecured credit), homebuilders, REITs.
 - **Hiking-cycle sector map** (2026 regime of sticky inflation, an oil shock and renewed hikes):
   - Homebuilders: counter-cyclical, EPS cut "like a waterfall"; don't touch until the Fed clearly signals no more hikes.
   - Utilities and REITs: can't lever up to grow EPS; own them for dividends only; a long cutting cycle is what makes them take off.
@@ -37,7 +39,7 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 - NFP: read composition (healthcare/education/government vs cyclicals) and **revisions** ("薛定谔的非农"). One weekly claims print is not a signal, especially around holidays.
 - ISM/PMI: new orders, employment and **prices paid** (> 70 = sticky inflation).
 - Beige Book: pricing power, consumer trade-down, and what is carrying growth (e.g. data centres as the "大腿").
-- Consumer: K-shape (high-income spending vs low-income stress), credit-card balances and APRs, delinquencies, retail-sales categories mapped to holdings.
+- Consumer: K-shape (high-income spending vs low-income stress), credit-card balances and APRs, delinquencies, retail-sales categories mapped to holdings. Pass-through is harder after 2020–22 (a burger already went from ~$6 to ~$10), so firms serving price-sensitive customers must choose between volume and margin ("客户群体很重要"); off-price chains gain from trade-down. For a beaten-down consumer name, the bottom comes when consumer data stabilise *and* guidance turns up (2025-11).
 - GDP: what share of growth comes from one engine (*AI investment ≈ 50–75% of 2026 GDP growth*). That engine is then "too important to fail", which also concentrates risk.
 - Shutdowns: historically little equity impact; the main cost is missing data.
 
@@ -47,7 +49,18 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 - *2026 Hormuz regime:* pre-war ~$73; three weeks at 98–110 = unresolved; < 90 = real-money de-escalation; > 110 sustained = recession risk; > 120 = escalation. Oil and stocks can turn in the same minute.
 - **Duration beats peak:** a 3-day spike matters less than > $100 held for 1–3 months. Inflation impact lags 3–4 months.
 - Check futures vs physical cargo prices, AIS ship tracking and SPR timing (releases "only buy time").
-- Scenario framework anchored on a clock: disruption resolved within ~2 months → shallow index floor; 2–6 months → deeper floor; > 6 months → no floor (stagflation). Assign the base case and size adds accordingly.
+- Scenario framework anchored on a clock: disruption resolved within ~2 months → shallow index floor; 2–6 months → deeper floor; > 6 months → no reliable floor (stagflation). Assign the base case and size adds accordingly. Translate each branch into GDP, index EPS growth and the P/E that growth earns. *Hormuz map, 2026-03-14 (consensus probabilities as quoted):*
+
+| Closure | Prob. | Brent | SPX 2026 EPS growth | Index path |
+|---|---|---|---|---|
+| 1–2 months | ~60% | peak 100–110 | 8–10% (from 10–12%) | ~−10%, floor ~6,100; 2027 barely touched |
+| 2–6 months | ~30% | 110–120 held | 6–8%; cyclicals negative | −15–20% to ~5,400–5,500; P/E 18–20× |
+| > 6 months | ~10% | 120–200 | ~0 or negative | bear −20–30% (~4,800); valuation reset |
+
+  Rules of thumb used: each +$10 of oil ≈ −0.2pt of GDP; +1pt on rates ≈ −0.5pt of GDP. The shipping lane matters, not the fighting: if tankers pass, the impact is small.
+- **Winners and losers swap in the short branch.** War winners (energy, defense) fade as oil retreats; war losers (airlines, cruises, online travel, materials) recover fast. Don't buy the losers while they fall on news; act at the news-clearing point (消息出清) on a stop pattern, and only in the index or names whose EPS grows in both years. In the medium branch everything else is negative, defensives included (slower, not immune), and much of $110–120 oil is already in energy prices. **Cash is safest** when risk assets are sold indiscriminately; in the long branch long Treasuries are not a haven either.
+- **Energy EPS lags the futures spike** (existing contracts are fixed; restarting supply takes weeks to months), so producers barely move in week one. Net-exporter status doesn't cap US pump prices: refineries are built for heavy sour crude while shale is light sweet, so the US trades both ways at world prices.
+- Airlines in a fuel shock: jet fuel nearly doubled and peacetime hedges were short, cutting FY EPS ~30–40% (2026-04). If you expect a long disruption, don't touch them; if you expect a quick reopening, ambush only the strongest charts with the least trapped supply, or wait for confirmed news and pay up for certainty.
 - Political economy: high gasoline prices matter about two months before elections. An administration under midterm pressure wants calm, so market pain itself becomes a turning catalyst. Verbal expectation management loses effect with repetition.
 - Being long energy can be an implicit political bet; energy is usually a news trade, not a long-term hold.
 
@@ -56,6 +69,7 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 - Restrictions are bargaining chips, not goals. Expect maximal opening demands and halfway settlements.
 - **TACO trade:** after tariff shocks, buy-backs tend to appear at pre-identified support zones. Beware path dependence: it won't always work.
 - Court rulings change the legal route, not the policy (tariffs re-imposed via Sec. 122/301/232/338: "换个马甲原地复活"). Take profits on "tariff-cancel" plays into the ruling.
+- **Incidence:** a tariff's cost is split between exporter, importer and consumer according to who has margin to absorb it; when no one can, the trade stops. Importers of high-end goods from China were hit hardest (*RH EPS ~13 → ~7, 2026-01*). Keep a tariff-exposure flag on each name in the valuation table.
 - Do the arithmetic on fiscal promises ("算账"): revenue claims vs spending commitments.
 - Government equity stakes (MP, INTC, quantum) produce a recurring day-one speculative spike. Results rarely follow the news.
 - Regulatory hits to big tech: "高高举起，轻轻放下" (raised high, set down gently); lawsuits usually settle for less than the headline ("掉块肉").
@@ -72,7 +86,8 @@ Core rule: **"看他做什么，不是说什么"** (watch what they do, not what
 
 - BoJ: a telegraphed hike causes only small carry-unwind selling; surprise hikes cause shocks.
 - The dollar: DXY 100 ±10% is normal, ±15% extreme; beyond that, crisis-only and short-lived. A weaker dollar helps US multinationals' earnings.
-- Gold: no valuation model. A debasement/geopolitics hedge capped at ~10% (max 15%) of assets; physically backed ETFs, no futures/CFDs. Silver is speculation. In speculative phases gold's technicals are distorted.
+- Gold: no valuation model. A debasement/geopolitics hedge in an "anti-inflation sleeve" capped at ~10% (max 15%) of assets, with any bitcoin counted inside the same cap (2026-02); physically backed (spot) ETFs, no futures/CFDs. Futures-based commodity ETFs lose to roll decay; prefer the spot ETF over miners unless you want the miners' extra beta, and own the asset rather than an asset-proxy company. Silver is speculation. In speculative phases gold's technicals are distorted.
+- **GDP growth ≠ equity returns:** since 1992 China's GDP grew ~51× while A-shares returned ~8× vs ~29× for the SPX (cited 2025-12). Markets that allocate capital back to shareholders (dividends, buybacks, index committees replacing laggards) compound; markets used mainly for fund-raising don't.
 - Korea (KOSPI margin debt, leveraged ETFs) works as a canary for global leveraged retail in memory/semis.
 
 ## 8. Politics & calendar

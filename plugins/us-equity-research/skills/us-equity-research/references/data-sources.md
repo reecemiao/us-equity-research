@@ -24,10 +24,12 @@ Rule 1 says fetch before you state a number. When the IBKR connector is availabl
 | Volume vs average | snapshot | `volume`, `avg_90d_usd_volume` | or compare against 20-day history |
 | NYSE advance/decline | snapshot | AD-NYSE (IND) | often REJECT without a subscription, so use the sector count instead |
 | Levels, trend state, RSI, MAs | history | daily bars: `period=ONE_YEAR`; weekly: `step=ONE_WEEK, period=FIVE_YEARS` | compute MAs and RSI in code from closes |
+| Rolling VWAP (institutional cost line) | history | daily bars with high, low, close, volume | Σ((H+L+C)/3 × volume) ÷ Σ volume over 5 (or 10, 60) sessions, computed in code |
+| Beta for the CAPM line | history | the stock and SPY daily closes, 1–2 years | regression slope of returns; cross-check a quote page's beta |
 | 52-week / 26-week / 13-week range | snapshot | `misc_statistics` | |
 | VIX band and term structure | snapshot | VIX, VIX9D, VIX3M (IND, CBOE); VIX futures via `search_futures` | contango vs backwardation; compute the VIX ÷ VIX3M ratio for the regime table in `market-structure-flows.md` §4 |
 | Implied move (68% band) | snapshot | underlying `implied_vol_underlying` → `daily_iv`; or the ATM straddle | `position_plan.py implied --price P --iv IV --days D`, or `--straddle S` |
-| Call/put walls, gamma strikes, collar check | `get_option_parameters` → `get_option_data` (bounded strikes) → snapshot `option_open_interest` | SPX/SPY or the stock, at the relevant expiry | biggest OI strikes near spot; check against the reported JPM collar strikes |
+| Call/put walls, gamma strikes, collar check | `get_option_parameters` → `get_option_data` (bounded strikes) → snapshot `option_open_interest` | SPX/SPY or the stock, at the relevant expiry | biggest OI strikes near spot; for the JPM collar, scan the quarter-end SPX expiry near spot −5%, −20% and +5% for ~15k–40k-contract outliers |
 | IV rank / richness | snapshot | `implied_volatility_percentile`, `historical_vol` | IV vs 30-day realised |
 | Put/call volume | snapshot | `underlying_today_option_volume`, `underlying_avg_option_volume` | today vs average |
 | 10y / 30y yields | snapshot | TNX, TYX (IND, CBOE) | **quoted ×10**: 49.38 = 4.938% |
@@ -69,6 +71,9 @@ Rule 1 says fetch before you state a number. When the IBKR connector is availabl
 | Single-stock EPS revision trend | Yahoo Finance quote → Analysis tab | consensus EPS now vs 7/30/60/90 days ago and the count of up/down revisions; adjusted (non-GAAP) basis |
 | Index forward EPS, forward operating margin, Mag-7 vs the 493 | Yardeni Research free chart books | for turns in forward EPS and margins |
 | SPX EPS growth, forward P/E, guidance counts | FactSet *Earnings Insight* (free weekly PDF) | weekly; read the front-page summary |
+| Hedge-fund size, leverage and liquidity by strategy | OFR Hedge Fund Monitor (US Treasury) | lagged by months: a learning and back-test tool, not timing |
+| Fund holdings | SEC 13F filings (or a 13F aggregator such as WhaleWisdom) | longs only, up to ~45 days after quarter-end; use rolling VWAP for the live cost picture |
+| Long-horizon allocation intentions | UBS Global Family Office Report (annual) | read held vs planning-to-add separately |
 
 ## Gaps, and where to go instead
 

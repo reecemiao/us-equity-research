@@ -9,6 +9,10 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - **Buffers:** shade triggers ~$1 or ~0.5% to avoid option-flush false breaks (e.g. 416 → 412, 175 → 174). If heavy volume trades at a level without a close through it, nudge the trigger just above the new high.
 - **Low-volume breaks are suspect.** A slow slide below a line on *lower* volume (缩量下跌) is a volume-price divergence and a possible false break: wait one more day. A gap below on volume is decisive.
 - **Retest test:** after a break, is the broken level rejected repeatedly (real) or reclaimed immediately (纸糊, paper-thin)?
+- **Why the close and open (2026-01):** both are auctions that clear at the price where the most shares trade, so they are the institutions' collective price. The open reprices overnight news (an after-hours spike can open ~3% lower); the close is the benchmark for index levels, fund NAVs, ETF rebalancing and trader pay. Extended-hours prints are thin and retail-led.
+- **A broken zone is reclaimed only by a close above its top** (2026-01). Once 100–120 support breaks, a close back at 105, or even 119, is a rebound after a breakdown (破位后的反弹); the bottom edge is where the resistance starts, not a trigger.
+- **Execution after a confirmed break:** after a close above resistance, buy after hours or wait next session for a pullback to the flipped level; in a strong tape split the order (e.g. 122 + 119) or accept paying up. After a close below support, sell after hours or into the next rebound into the broken zone, accepting that a weak tape may not give one. An overnight reversal on genuinely new information (*LMT, 2026-01-07/08*) is decided by the next open.
+- Widely shared levels get front-run: fills often come slightly above a popular support (2025-10).
 
 ## 2. Levels as graded zones
 
@@ -17,6 +21,15 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - Split wide zones into upper and lower halves. Losing the upper half means more than half the chips are trapped and the odds of breaking the lower edge rise.
 - List levels one by one and never skip ("千万不要跳着看").
 - **Where valuation and technical zones overlap = best zone.**
+- **Grading strength (2026-04).** Two kinds of level: *points* (Fibonacci levels, trendlines, channel edges, necklines, prior highs and lows; near-exact) and *zones* (consolidation ranges). Read the structure first (it sets the trend), then the zones inside it. Precedence:
+  1. Point or structure > zone; macro (bigger structure) > micro. A 61.8% point inside a 100–120 zone splits it, and the side above the point is the stronger half.
+  2. A structure formed over longer time beats a shorter one (a 2-month trendline beats a 2-week one).
+  3. A zone traded for longer beats a shorter one; at equal duration, more volume wins.
+  4. **Time beats volume:** a 3-month range outranks three heavy-volume days.
+  5. Strength is fuzzy (30 vs 35 days is no difference) and relative to the stock's own history, and it evolves with retests. The practical job is to separate strong from medium.
+  - Once a point breaks, the zones overlapping it become secondary. A stock whose structure is fully broken (*OKLO, 2026-04*) has zones only: weight them by time, then volume.
+  - Daily is the minimum timeframe for US stocks; switch to weekly when the daily is unclear; monthly loses too much.
+  - Stacked strong supports usually mean institutional ownership and a steadier stock; retail-heavy names are less stable (2025-11).
 - **Technicals need institutional participation.** They are self-reinforcing statistics ("市场本无路，走的人多了就成了路"), so they work best above ~$20bn market cap; ~$10bn is the floor and < $5bn is unreliable; OTC or promoted names are invalid (2026-09).
 - **Small vs big structure:** breaking a small downtrend line, box top or small W-bottom inside a reasonable valuation zone justifies only a small add; the big structure overhead still decides the trend.
 - **Untested ranges:** give no levels for stocks listed less than ~1 year (no chip exchange). Supports older than ~5–12 years are weak because the holders are gone. Vertical rallies leave air pockets (真空地带, "大马路平趟") with nothing to stop a fall.
@@ -67,6 +80,12 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - **Multi-timeframe:** daily overbought with weekly/monthly not overbought = room left. Weekly/monthly overbought or divergence = late-stage trend that must repair on that timeframe (timing unknown). Daily RSI ≈ 20 on an index or sector ETF = rare oversold (bounce likely, not guaranteed).
 - **Moving averages:** the 100-DMA and 200-DMA are quant/institutional buy triggers and the typical correction target. Losing the 200-DMA = consolidation phase. A rising MA catching up to a flat price forces a resolution. Below the 200-DMA is not an entry for a weak sector.
 - **Bollinger:** the daily middle band as the bull/bear pivot for swing names; weekly/monthly upper bands as caps.
+- **Rolling VWAP = the institutions' cost line (2025-12).** 13F filings arrive up to ~45 days after quarter-end; a rolling multi-day VWAP shows aggregate cost daily. Typical price (H+L+C)/3 × volume, summed over a **5-day** window (10-day is similar; 60-day shows slower money); trading desks are judged against these windows. Four states:
+  1. **Fresh break below**, usually on volume: institutions are selling; how far it falls is set by the support map, not the line.
+  2. **Staying below:** they are underwater; the falling line acts as resistance, and rebounds to cost get sold.
+  3. **Reclaim:** selling is largely done; a reversal is confirmed when the next day follows through, a pullback holds near the line and the line turns up.
+  4. **Staying above:** they hold and add lightly; in consolidations the line catches up and becomes support.
+  - The line lags the trades ("成交在前，黄线在后"); judge the reaction at support. It needs institutional volume (large caps, not illiquid names), and it never replaces the graded zones and stop patterns. *NVDA broke its 5-day cost on 2025-12-11 and drifted lower; its 60-day cost had been underwater since late August.*
 - **Fibonacci 38.2% / 61.8%** retracements of the last big leg = "allowed" pullbacks that keep the bull structure.
 
 ## 6. Volume
@@ -82,7 +101,7 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - Never chase at the open into resistance. The first 30 minutes are "garbage time"; judge in the last hour.
 - Use a high-volume day's low or high as the short-term arbiter (a close below confirms a pullback; a new high confirms continuation).
 - Index first: time the market off the **SPX**; the NDX won't move independently. A V-reversal needs an SPX new high to confirm.
-- Futures–cash basis: estimate the cash open from futures and map it onto trigger levels to build opening scenarios.
+- Futures–cash basis: estimate the cash open from futures and map it onto trigger levels to build opening scenarios. Weekend CFD quotes on indices are thin and not a signal; wait for the Sunday-evening futures open (2026-03).
 - Upper half vs lower half of a range: a break of the upper half means a grind (拉锯), not a crash.
 
 ## 8. Risk/reward from levels

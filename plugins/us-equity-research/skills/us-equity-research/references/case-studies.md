@@ -111,3 +111,20 @@ Worked examples showing the method end to end. **All prices and levels are histo
 - **Supply and demand:** day-1 float 6.3–8.7%, ~23 lockup release points in year one, ~20% retail allocation (weak institutional appetite), SOX already in a bear market.
 - **Monitoring:** two KPIs each quarter, revenue growth (> 40%) and operating margin (from ~15% toward > 35%). No technical levels for a year.
 - **Lesson:** the price is a growth forecast; translate it, decide which rung you believe, and let the lockup calendar set the timing.
+
+### 23. The revision count turns before the index does (Q4-2025 season → Mar 2026)
+- **Gauge:** current-FY EPS raised/cut per weekly batch went 9/2, 10/9, 33/20 (two-thirds raised), then 26/22 ("just over half", flagged as an early sign only), 24/16, 5/11 (under half: "getting more serious") and 7/20 in the small tail batch (discounted). Cap-weighted 2026 SPX EPS still edged up (+11.8% → +12.6%), because the giants reported early.
+- **Overlay (2026-03-07):** the sector table was collected before a new war hit oil. Materials (+25%) had energy at 40–60% of costs (oil ≥ $100 for a quarter ≈ −20% EPS); IT (+22%) assumed AI monetization works. 2027 EPS 340.67 × 18–22× → 6,132–7,494, i.e. a ~6,100–7,500 year-end range.
+- **Plan:** an index entry near 6,700 with a final test of ~6,600; a close below 6,600 → step aside and re-enter near 6,100; a 10-point growth cut moves every level ~10% lower (~5,500). The scenario clock then set floors of ~6,100 / ~5,400–5,500 / ~4,800 (60/30/10%), and the 6,316 low came inside the first branch (case 10).
+- **Lesson:** breadth of revisions is the early warning; read it with the sector mix and the cap-weighted total, then stress what consensus hasn't priced.
+
+### 24. A collar strike pins, then lets go (SPX, Mar 2026)
+- **Setup:** the Q1-2026 JPM collar showed abnormal open interest at the quarter-end expiry: long put 6475 (~37.6k contracts), short put 5470 (~34.5k), short call 7155 (~34.7k). Into expiry, dealer re-hedging thickened the book around 6475 and pulled price back to it.
+- **Path:** on 2026-03-27 SPX opened below 6475 and chopped within ~50–70 points of it (still pinned); once the deviation grew, the braking stopped and the index slid without resistance. The next long put was pre-estimated at spot −5% (~6,000, where ~10k contracts of June OI already sat) and confirmed only after the roll.
+- **Lesson:** a hedge strike is a magnet near expiry and an accelerant once clearly broken; find it from the option chain, not from headlines.
+
+### 25. Months ahead and the quality of overvaluation (semis, May 2026)
+- **Measure:** AMD 455 vs FY26 ceiling 280 and FY27 ceiling 439 = at least 18 months of earnings priced (2026-05-10); ARM and MCHP ~24 months; ADI ~17. Much of the semis table was red at once (KLAC ~40×, MPWR above its FY27 ceiling at 42×).
+- **Quality:** AMAT's run came with FY27 EPS raised to 15.6; CSCO's came with FY26 nudged 4.14 → 4.20 at 120 against a 90 next-FY ceiling, a concept ride. NVDA, not stretched, was the leader with limited downside.
+- **Rule applied:** holders ride with an exit pattern or scale out into strength; non-holders don't chase; when a whole group is red, a pullback has followed each time (SOXX broke down in June–July 2026, case 16), harshest for the most stretched and the concept riders.
+- **Lesson:** convert "overvalued" into months of time risk, and ask whether real EPS raises stand behind the price.

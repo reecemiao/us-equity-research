@@ -4,6 +4,8 @@ How each indicator is read. Numbers in *italics with dates* are historical examp
 
 General principle: **short-term price is a supply/demand question.** Systematic money (CTAs, dealers, vol-control, leveraged ETFs) is mechanical, has no fundamental view and has finite "bullets". Discretionary money (hedge funds, long-only, retail) rotates. Positioning extremes are fuel in both directions. Positioning data lags 1–2 weeks, so it cannot tell you whether today's rally is short covering or real buying.
 
+Regimes (2025-10): a bull market is demand-led (growth, low rates, FOMO) with shrinking supply (buybacks); a bear market is supply-led (panic selling, issuance and lockup releases, forced deleveraging) with demand dented by high rates. The classic top trigger is rising supply or a turn to QT/hikes; leverage is what turns a decline into a crash.
+
 ---
 
 ## 1. CTA / trend followers (点位, 触发)
@@ -22,7 +24,9 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - **Gamma squeeze conditions:** big open interest at a strike + price at or just above it + **close to expiry** (Thursday close / Friday open). Early-week breaks let holders take profit and defuse it ("太早不行、太晚不行、太远不行"). Check whether call OI is rolled or allowed to expire.
 - **Single-stock call walls** every $5–10 pin mega-caps ("一点一点磨"); a gap through the wall forces dealer buying. Put OI building below = sentiment shift.
 - **Opex / triple witching** (三巫日): chaotic process, calm result. Don't read direction from witching-day volume. After expiry, volatility is released. Close short-dated speculative options beforehand.
-- **JPM hedged-equity collar (JHEQX):** quarterly long put / short put / short call. Above the long put, dealers buy dips; a break near expiry becomes forced selling. Read the strikes as the quarter's high-probability range (*Q2-2026: floor ~6150, ceiling ~6865*). The collar is separate from JPM's tactical desk calls.
+- **JPM hedged-equity collar (JHEQX):** quarterly long put (~5% below spot) / short put (~15–20% further down) / short call (~5% above), reset on the quarter's last trading day; sister funds roll 1–2 months later. Read the strikes as the quarter's high-probability range (*Q1-2026: 6475 / 5470 / 7155; Q2-2026: floor ~6150, ceiling ~6865*). The collar is separate from JPM's tactical desk calls.
+  - **Find the strikes yourself** (2026-03): on the quarter-end SPX expiry, look for abnormal open interest (~15k–40k contracts at one strike; almost nothing else carries tens of thousands). Pre-estimate the next long put at spot −5% and confirm after the roll.
+  - **Mechanics:** dealers hedging the other side re-hedge most often near the strike, so book depth thickens and price is pinned (磁吸点), more so as expiry nears: support near the long put in a falling market, resistance near the short call in a rising one. A small overshoot (~0.5%, 50–70 SPX points) still gets pulled back; beyond that the braking stops and the move accelerates (*SPX opened below 6475 on 2026-03-27, chopped, then slid*). A clean break above the short call does the same upward. Treat it as one indicator among several.
 - **Leveraged ETFs:** daily rebalancing creates mechanical end-of-day flows (*~$100bn notional semis LETFs ≈ $2bn of flow per 1% SOX move, May 2026*). They create positive loops up and 多杀多 loops down, plus volatility decay for holders.
 - **Combined events** (CTA trigger + negative gamma + opex + thin book) produce "perfect intraday liquidity stampedes". *Example: 2026-11-20.* After a negative-gamma reset, mechanical crash risk is lower.
 
@@ -67,7 +71,9 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - Read **gross**, **net**, **long/short ratio**, sector net allocation, each with 1y/3y/5y percentiles.
 - High gross + falling net = leverage going into shorts (squeeze fuel). Net at a low percentile + rising index = HFs "坐轿子" (riding lightly), the only marginal buyers with dry powder → they must chase if the rally holds (year-end high-water-mark incentive).
 - Short covering can keep fuelling a rally until net exposure normalises to around the 50th percentile.
-- **Real pain comes only when longs de-gross**, not when shorts are added.
+- **Real pain comes only when longs de-gross**, not when shorts are added. L/S gross near its ~3× practical cap (*~2.9×, Mar 2025*) leaves no room but de-grossing. Net leverage turning negative is rare and violent: hedge funds run similar systems and move as a herd.
+- Multi-strategy platforms re-allocating between strategies cause abrupt style switches (a leading sector suddenly stalls) and choppy, trendless months ("猴市"); crowded overlap across platforms amplified the Mar–Apr 2025 selling.
+- CTAs and global macro trade equities as one leg of a cross-asset risk budget, so they buy overvalued markets and sell cheap ones without reference to valuation.
 - Record sector gaps (e.g. semis overweight vs software record underweight) mark crowded pair trades that unwind violently.
 - *Scale examples:* fundamental L/S gross ~205–220%, net ~43–57%; overall gross ~300–315%.
 
@@ -79,7 +85,19 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - **Mutual funds:** ~95% household money ("steady retail"); October fiscal-year-end selling; heavy Oct–Jan buying.
 - **Net equity supply:** big IPO clusters and mega-cap equity raises (positive net supply) historically coincide with turbulent peaks (2000, 2009, 2020–21). Track lockup calendars.
 - **Index inclusion:** passive buying happens at the open; chasing is late. True price shows once passive buying is done. For mega-IPOs, size the passive dollars (weight × index AUM) against the tradeable float; passive money is slow and staggered, so it can't absorb a pumped float (see the IPO playbook in `sector-theme-playbooks.md`).
-- **Mandate rotation:** funds with minimum equity allocations hide in defensives (staples, MCD, KO, WMT) and use health care as a "bridge" (过桥) during tech sell-offs. That is relative-performance management, not fundamentals, and it reverses when tech stabilises. Retail's defence is cash.
+- **Mandate rotation:** funds with minimum equity allocations hide in defensives (staples, MCD, KO, WMT) and use health care as a "bridge" (过桥) during tech sell-offs. That is relative-performance management, not fundamentals, and it reverses when tech stabilises. Retail's defence is cash. *WMT at ~40× forward, above six of the seven mega-cap tech names (2026-02 to 05), was this "parking" effect.*
+- **ETF creations and redemptions move whole sectors** (2026-02). When leaders' EPS jumps, the sector gets overweighted; ETF creations then force buying of every constituent by weight, whatever its own EPS, which draws more chasing. Redemptions do the reverse. *Industrials ran far above their FY27 ceilings (ETN, CMI) while cheap software kept falling, Jan–May 2026.* Overweighted sectors fall fast when money rotates out; underweighted ones rebound fast once they stabilise.
+- **Who moves what, and when they rebalance** (2025-09; drift threshold that triggers a rebalance):
+
+| Participant | Main price effect | Drift threshold / cadence |
+|---|---|---|
+| Hedge funds (incl. CTA, stat-arb) | intraday trend and multi-week group moves; direction of gross/net leverage | 3–5%; monthly or event-driven, daily in turmoil |
+| Banks / market makers | liquidity; open/close amplification; gamma hedging after closes beyond big strikes | ~5%; weekly–monthly |
+| Mutual funds, ETFs | NAV execution makes open and close volume U-shaped; steady inflows; Oct–Dec tax-loss selling | 5–10%; ~quarterly |
+| Pensions | stabilising; quarter-/month-end rebalancing | ~10%; semi-annual–annual |
+| Insurers, endowments | slow, dampening | 10–20%; ~annual |
+
+  Short-term index direction comes from hedge-fund leverage, dealer gamma and bank positioning, not retail. Redemption selling is price-insensitive.
 
 ## 7. Retail
 
@@ -100,7 +118,7 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 
 ## 9. Short interest & squeezes (嘎空 / 轧空)
 
-- Ingredients: high short interest / record ETF shorts + positioning washed out + oversold RSI + a catalyst. Squeezes run until volume on up-days fades.
+- Ingredients: high short interest / record ETF shorts + positioning washed out + oversold RSI + a catalyst. Squeezes run until volume on up-days fades. The signature is a volume burst or large daily gains; higher highs on shrinking volume are light buying, not yet a squeeze (*IGV, with its 200-DMA as the watch level, 2026-05*). While a long-semis / short-software pair runs, funds add shorts on every software bounce, so rebounds last only as long as covering does.
 - Short interest is two-way fuel: a squeeze if up, an accelerant if down.
 - Most-shorted index ranking (e.g. R2K > SPX > NDX) tells you which rallies hardest on good news.
 - Test a sector squeeze thesis against its macro driver (e.g. utilities vs the 10y: if yields fall and the sector still lags, the thesis fails). Squeezes are 1–2 month trades, not 3-year holds.
@@ -124,6 +142,8 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - September is the worst month on average; October and February are the most volatile; Oct ~26–27 is the average seasonal low; November is the best month on average; Santa rally (last 5 + first 2 sessions) is up ~77% of the time; first half of July is historically strong; late March/early April often marks a low.
 - Midterm years: volatility rises into the vote; post-midterm 6–12 month returns have historically been positive.
 - Midterm-year October is especially volatile (*2026: a calm first half, then sharp moves in the last two weeks*); a pre-Thanksgiving rebound is common.
+- Long-run base rates (as cited 2025-12): SPX up in ~79% of years since 1945; $1,000 invested only Nov–Apr since 1945 grew to ~$462k vs ~$16k for May–Oct only; dividend reinvestment is most of the compounding (~$7.3m with it vs ~$0.5m without); FOMC days and the day before (~7% of sessions since 1997) carried a disproportionate share of returns; of the 1999 S&P 500 only ~193 members remain (19 of the NDX-100), so long holds need periodic review; the biggest later gains came from post-crisis entries (2011, 2016, 2018, 2020, 2022, Apr 2025), which only the unlevered could buy.
+- Since ~2022 the market partly drives the economy through the wealth effect (more retail, 401k and options money), so pre-2020 seasonal and cyclical patterns have been less reliable (2026-02).
 - Use statistics as context and say the sample size. Quants trade them, so they are reflexive, not 刻舟求剑.
 
 ## 13. Surveys & sentiment
@@ -131,3 +151,4 @@ General principle: **short-term price is a supply/demand question.** Systematic 
 - BofA FMS: cash < 4% = sell-signal territory; low hedging = hidden scramble risk; record "no crash protection" = complacency.
 - Prediction markets (Polymarket) are a third-party cross-check, never a primary input.
 - When >50% of surveyed institutions name the same tail risk, positioning is usually already defensive.
+- **Family-office surveys** (UBS, read 2026-07-11): the most conservative long-horizon money. Read *held* and *planning to add* separately: high exposure with few planned adds is saturation in the leading theme (*AI held by 65%, adding 7%*); planned adds show where the next long-term dollar goes (*infrastructure 16%, robotics 14%; none for space, nuclear or quantum*). A record share planning to change strategic allocation (*60%, vs 27–37% in earlier years*) is a warning. Compare their 12-month risk list with the 5-year one (debt crisis, financial crisis, recession), which shows what they are quietly hedging.

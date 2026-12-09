@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.3.0 — 2026-12-09
+Recalibrated from 33 new transcripts (2025-08-31 to 2026-07-11). All are weekly member deep-dives: earnings-season valuation tables for Q3-2025, Q4-2025 and Q1-2026, sector EPS tables, and teaching episodes on flows, options and technique.
+- SKILL.md:
+  - Rule 4 now says why the close and open count (both are auctions), and that a broken zone is reclaimed only by a close above its top.
+  - Workflow B adds a months-ahead read, revision-path stability as trust in the band, structure-first levels and the 5-day rolling VWAP.
+  - Workflow D adds a wait threshold for pending builds, holder vs chaser at the ceiling, and clock-based shock plans.
+  - Workflow E gives each scenario branch a probability and an EPS/P/E path.
+  - Workflow G adds revision-count thresholds, the "what hasn't consensus priced" stress and the calendar rule for the index.
+- `technical-rules.md`:
+  - Grading level strength: points vs zones, structure first, time beats volume.
+  - Rolling VWAP as the institutional cost line, with four states.
+  - Auction mechanics behind the open/close rule, plus execution templates after a confirmed break.
+  - Weekend CFD quotes are not a signal.
+- `valuation-earnings.md`:
+  - Months-ahead calculation and the 6–12 / 18 / 24-month horizon.
+  - Quality of overvaluation: real EPS raises vs a concept ride.
+  - Revision-path volatility as a reliability grade; flat next-FY EPS counts as decline-type; windfall declines; out-year EPS as a model.
+  - CAPM expected-return line for high-beta stocks; per-name multiple adjustments; China ADRs and commodity processors.
+  - Index calendar rule, Fibonacci zone map with index→stock drawdown mapping, and rescaling on a growth cut.
+  - "What hasn't consensus priced" step for the sector table; revision-count thresholds with the Q3-2025, Q4-2025 and Q1-2026 runs; the flow-vs-fundamental sell-off test.
+- `market-structure-flows.md`:
+  - JPM collar: finding the strikes from open interest, and pin-then-release behaviour.
+  - ETF creations and redemptions moving whole sectors.
+  - Participant and rebalancing table; HF gross cap and multi-strategy style switches.
+  - Supply/demand regimes, base rates, the squeeze signature, and how to read family-office surveys.
+- `macro-playbook.md`:
+  - Hormuz scenario table with probabilities, GDP and EPS paths.
+  - Winners and losers swapping when a shock clears; energy EPS lag.
+  - Tariff incidence, the Fed as a trading factor, and the gold + bitcoin sleeve cap.
+- `position-risk-rules.md`:
+  - Clock-based tranche cuts and the pending-build wait threshold.
+  - Defensive-name sizing, holder vs non-holder at the ceiling, event and M&A-rumour trades.
+  - Venture-bucket structure, ~10% lifeline cash, close-or-roll for every option, and synthetic positions as an advanced tool (the guardrail stands).
+- `sector-theme-playbooks.md`:
+  - March-2026 AI monetization baseline (share of growth vs needed), the payback clock, and 20× as the failure ceiling.
+  - Late-cycle "trading smaller" sign.
+  - Bank model split, broker/exchange ladder, payments/BNPL avoid, defense budget logic, consumer trade-down, dividend selection, US-listed Chinese stocks, and the theme-IPO drain then resonance.
+- Case studies 23–25: the revision count turning before the index, a collar strike pinning then letting go, and months-ahead with quality of overvaluation. Also new heuristics, about 40 glossary terms and new data sources (rolling VWAP and beta from IBKR history, OFR Hedge Fund Monitor, 13F lag, UBS Family Office Report).
+- **Changed views:**
+  - The JPM collar break is no longer treated as instant forced selling: a ~0.5% overshoot is still pinned, and the move accelerates only beyond it.
+  - The AI monetization tracker now states its metric. The Mar 2026 share-of-growth version ranked MSFT first; the Aug 2026 bp version ranked GOOG first on speed.
+  - The gold cap now covers gold and bitcoin together.
+  - The S&P 500 multiple history note is corrected: Dec 2025 used 16–18× / 13–15×.
+  - Energy went from no medium-term upside (Jan 2026) to leading 2027 growth (Mar 2026), with the war largely priced.
+  - Health Care's 2026 growth was cut to ~5.6% in Mar 2026 before it led 2027 in Nov.
+
 ## 1.2.0 — 2026-12-01
 Recalibrated from 23 new transcripts (2026-05-31 to 2026-11-29), all weekly member deep-dives on valuation tables, process rules and themes.
 - New workflow G in SKILL.md, a quarterly refresh: weekly earnings-season valuation tables with an EPS revision count, a 13-sector EPS-growth ranking, and the S&P 500 fair range, with each sell-off diagnosed as a P/E event or an EPS event.

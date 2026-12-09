@@ -32,6 +32,12 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 小结构 / 大结构 | small (local) vs big (major) chart structure |
 | 悬空 | price suspended far above its new support (gap breakout, no chip exchange) |
 | 中枢 | pivot / central zone of a range |
+| 点 / 区间 / 结构 | point level (Fibonacci, trendline, neckline, prior high/low) / zone (consolidation range) / trend-defining structure |
+| 烈度 / 时间优先 | strength of a level / time beats volume when grading it |
+| 破位后的反弹 | a rebound after a breakdown (not a reclaim until the zone top is retaken on a close) |
+| 刺破 | intraday poke through a level (doesn't count) |
+| 开盘拍卖 / 收盘拍卖 / 集合竞价 | opening / closing auction / call auction (max-volume price) |
+| 磁吸点 / 钉住效应 | magnet level / pin effect near a big option strike |
 
 ## Patterns & indicators
 | 术语 | Meaning |
@@ -57,6 +63,9 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 缩量新高 / 放量新高 / 缩量反弹 | low-volume new high / high-volume new high / low-volume rebound |
 | 上升旗形 / W底 / 头肩底 / 颈线 | bull flag / double bottom / inverse head-and-shoulders / neckline |
 | 锤子线 / 分时图 | hammer candle / intraday chart |
+| 滚动VWAP / 锚定VWAP / 典型价格 | rolling multi-day VWAP (institutional cost line) / anchored VWAP / (H+L+C)/3 |
+| 机构成本 / 浮盈 / 浮亏 | institutional cost basis / unrealised gain / unrealised loss |
+| 反抗力度 | strength of the buyers' reaction at support |
 | 坚决不买 / 单条件判断 | hard no-buy veto / one matching condition is enough |
 
 ## Flows & positioning
@@ -92,6 +101,13 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 带血的筹码 | distressed shares dumped by a blown-up fund |
 | 泥沙俱下 | indiscriminate sell-off |
 | 交投热情 | trading activity / turnover (drives brokers and exchanges) |
+| 领口策略 / 看跌期权价差领口 | collar / put-spread collar (JPM hedged equity) |
+| 偏差阈值 / 税务收割 | rebalancing drift threshold / tax-loss harvesting |
+| 超配 / 减配 / 被动高配 | overweight / underweight / a sector lifted wholesale by passive and ETF flows |
+| 申购 / 赎回 | ETF creation / redemption (forces buying or selling of constituents) |
+| 拥挤交易 / 重叠交易 | crowded / overlapping trades across funds |
+| 击鼓传花 / 站岗 | pass the parcel / left holding at the top |
+| 家族办公室 / 聪明钱 | family office / smart money |
 
 ## Valuation & fundamentals
 | 术语 | Meaning |
@@ -131,6 +147,21 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 计算承诺 | take-or-pay compute purchase commitments |
 | 核电外壳的公共事业 | a utility in a nuclear shell (power producers) |
 | 拖字诀 | delay tactic (e.g. sale-leasebacks deferring depreciation) |
+| 提前交易N个月 | price already discounting N months of future earnings |
+| 概念搭车 | concept ride: price up without EPS raises |
+| 生死大考 / 打摆子 / 股性 | every report a life-or-death exam / estimates swinging up and down / a stock's character |
+| 不保熟 | "not guaranteed ripe": out-year EPS that may not arrive |
+| 从饭碗里挤出来的EPS | EPS squeezed out of cost cuts, not growth |
+| 小苗头 | an early, unconfirmed sign (e.g. a revision-count turn) |
+| 消息出清 | news fully priced; the turning point to buy the losers |
+| 验证年 / 沉没成本 | verification year (AI monetization, 2026) / sunk cost |
+| 政策股 / 消息股 / 业绩股 | policy-driven / news-driven / earnings-driven stock |
+| 中概股 | US-listed Chinese stocks (technicals only) |
+| 经扛经揍 / 扛揍 | can take a beating (resilient) |
+| 资本资产定价模型 (CAPM) / 量化红线 | CAPM / a model-based sell line |
+| 安全的股息才是股息 | only a safe dividend counts |
+| 补库存 | inventory replenishment (munitions) |
+| 消费降级 | consumer trade-down |
 
 ## Position & risk
 | 术语 | Meaning |
@@ -170,3 +201,10 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 地狱之门 | the 10-year yield at 5% |
 | K型经济 / 降级消费 | K-shaped economy / consumer trade-down |
 | 七大权重 / 493 | the Mag-7 / the rest of the S&P 500 |
+| 阶段性止盈 | staged profit-taking |
+| 金字塔式买法 | pyramid buying (smallest at the shallowest tier) |
+| 埋伏 | ambush: pre-position for an expected catalyst |
+| 合成多头 / 合成空头 | synthetic long / synthetic short (options) |
+| 救命钱 / 趴下 | lifeline cash (~10%) / lie flat in a crisis |
+| 现金不咬人 | cash doesn't bite |
+| 风投仓位 | venture bucket (tracked outside the main exposure) |

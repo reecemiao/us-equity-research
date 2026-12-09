@@ -18,6 +18,11 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **风水轮流转 / 打一枪换一个地方**: leadership rotates; idle money hits and runs between sectors.
 - **你和机构的"防御"不一样**: institutions defend with defensive stocks (mandates); retail defends with cash.
 - **怎么炒上去的是散户，怎么砸下来的也是散户**: in a low-float IPO, retail pumps it and retail dumps it.
+- **机构没有想割你 / 机构要的是波动**: institutions aren't out to fleece retail; they fight each other and need two-way swings. You get hurt by standing against the flow.
+- **春江水暖鸭先知**: institutions sense risk first; a break of a key level is their tell, before the estimates change.
+- **有流动性才有真实的说服力**: only liquid prices persuade; weekend CFD quotes and after-hours prints don't.
+- **人多的地方少扎堆**: avoid the crowd; patience in a non-moving quality name beats chasing what already ran.
+- **炒得越来越小**: when a theme trade migrates to ever-smaller corners of its supply chain, it is running out of story.
 
 ## Valuation & fundamentals
 - **股市炒的是前瞻预期**: the market trades forward expectations (6–12 months).
@@ -34,7 +39,13 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **做强不做弱 / 选择简单的**: trade the sectors with the strongest next-year growth, and prefer growth that is simple to forecast.
 - **做大不做小 / 大鱼吃小鱼**: in a duopoly, back the bigger, more mature player.
 - **每次财报像过鬼门关**: every report is a gate for a richly valued grower.
-- **卖方卖瓜说瓜甜**: the seller always says the melon is sweet; haircut sell-side optimism.
+- **卖方卖瓜说瓜甜**: the seller always says the melon is sweet; haircut sell-side optimism. And when even the salesman stops raising estimates, worry.
+- **高估不追**: don't chase the overvalued; a chaser is betting on further raises with principal, a holder only risks profit.
+- **要信早信 / 买消息卖事实**: if you believe, believe early; event trades are bought on the rumour and sold on the fact.
+- **战争不等于军工行情**: war draws down munitions; budgets and replenishment pay later.
+- **投资基于事实，不是想象**: when the facts change (earning power collapses), update; "US stocks only go up" is not a fact.
+- **政策股 vs 业绩股**: know whether you are trading policy, news or earnings; many think they trade fundamentals when they trade headlines.
+- **抱团大股票 / 做金融股最好做强者**: in uncertain groups, the market pays for the biggest and strongest.
 
 ## Technicals
 - **差一分钱也是没过**: a level is cleared only on the close or open.
@@ -45,7 +56,9 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **凡是交易一定会留下痕迹**: trades leave traces; use levels and volume, not narratives.
 - **给出位置不代表一定到**: giving a level doesn't mean price will get there.
 - **单条件判断**: one matching no-buy veto is enough; don't stack "but if also…".
-- **市场本无路，走的人多了就成了路**: technicals work because enough money trades them, so only where institutions participate.
+- **市场本无路，走的人多了就成了路**: technicals work because enough money trades them, so only where institutions participate. A level shifts the odds from 50/50 to ~60/40–70/30; the edge pays over many bets, like a casino's.
+- **时间优先于成交量**: a long-traded range outranks a short burst of heavy volume.
+- **成交在前，黄线在后**: the institutional cost line (rolling VWAP) shows what has already been traded.
 
 ## Risk & process
 - **计划你的交易，交易你的计划**: plan your trade, trade your plan.
@@ -71,3 +84,11 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **没出现的时候不要吓自己，出现的时候不要害自己**: don't scare yourself before a risk appears; don't hurt yourself by dithering when it does.
 - **牛市很容易亏钱**: bull markets are where people lose money, because they relax.
 - **一年赚三倍很容易，三年赚一倍很难**: tripling in a year is easy, doubling in three is hard; fast gains are easily given back.
+- **不怕十次小亏损，绝不允许一次黑天鹅**: accept ten small losses, never one black swan.
+- **永远把你的账户看成一个总体**: treat the account as one whole.
+- **市场不是比谁赚得最多，是比谁活得最久**: the game is survival, not the biggest single win.
+- **现金不咬人**: cash doesn't bite; the urge to be fully invested is psychology, not method.
+- **一个好机会就够了 / 等风来**: you don't need every opportunity; one good deep entry is enough, then wait for the wind.
+- **会买不会卖没有用**: buying without an exit plan is useless.
+- **子弹再飞一会儿**: let the bullets fly a while before judging a new shock.
+- **慢才是快**: slow is fast; grow principal through income, then compound.
