@@ -38,6 +38,7 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 刺破 | intraday poke through a level (doesn't count) |
 | 开盘拍卖 / 收盘拍卖 / 集合竞价 | opening / closing auction / call auction (max-volume price) |
 | 磁吸点 / 钉住效应 | magnet level / pin effect near a big option strike |
+| 顶到屋檐 | up against strong overhead resistance |
 
 ## Patterns & indicators
 | 术语 | Meaning |
@@ -66,6 +67,8 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 滚动VWAP / 锚定VWAP / 典型价格 | rolling multi-day VWAP (institutional cost line) / anchored VWAP / (H+L+C)/3 |
 | 机构成本 / 浮盈 / 浮亏 | institutional cost basis / unrealised gain / unrealised loss |
 | 反抗力度 | strength of the buyers' reaction at support |
+| 组合止跌形态 / 启明星 | multi-day stop-decline combination / morning star |
+| 衰竭缺口 | exhaustion gap (often the third in a row) |
 | 坚决不买 / 单条件判断 | hard no-buy veto / one matching condition is enough |
 
 ## Flows & positioning
@@ -108,6 +111,13 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 拥挤交易 / 重叠交易 | crowded / overlapping trades across funds |
 | 击鼓传花 / 站岗 | pass the parcel / left holding at the top |
 | 家族办公室 / 聪明钱 | family office / smart money |
+| 机械式买盘 / 被动买盘 / 主动买盘 | forced (rules-driven) / passive / voluntary buying |
+| 付费抬轿子 | paying up to push price higher once forced buying ends |
+| 阴跌 | slow, low-volume bleed |
+| 试盘 | probing with small positions |
+| 痛点 | pain point (the drawdown that changes behaviour) |
+| 准备期 | "preparation" band: VIX 20–22, hedging building |
+| 换股比例 | exchange ratio in an all-stock merger |
 
 ## Valuation & fundamentals
 | 术语 | Meaning |
@@ -161,6 +171,11 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 资本资产定价模型 (CAPM) / 量化红线 | CAPM / a model-based sell line |
 | 安全的股息才是股息 | only a safe dividend counts |
 | 补库存 | inventory replenishment (munitions) |
+| 可见性 | visibility of future earnings |
+| 未履约义务 (RPO) / 积压订单 | remaining performance obligations / backlog |
+| 剩余价值担保 / 风险敞口 | residual-value guarantee / exposure |
+| 增速见顶 vs 衰退 | growth rate peaking (still positive) vs decline (below zero) |
+| 新云 | neocloud |
 | 消费降级 | consumer trade-down |
 
 ## Position & risk
@@ -179,7 +194,7 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 超额收益 | excess return over the index |
 | 踏空 | missing the rally |
 | 鸡肋 | not worth the trouble |
-| 上车 / 下车 / 跳车 / 到站 / 试驾 | buy / sell / bail out / price reached the plan / small starter |
+| 上车 / 下车 / 跳车 / 到站 | buy / sell / bail out / price reached the plan |
 | 抄作业 / 抄全套 | copy someone's trades / copy the whole plan |
 | 定投不择时 | DCA doesn't time the market |
 | 私房钱 / 风险投资仓 | money you can afford to lose / venture bucket |
@@ -208,3 +223,8 @@ Use these terms when answering Chinese-language users. Grouped by topic.
 | 救命钱 / 趴下 | lifeline cash (~10%) / lie flat in a crisis |
 | 现金不咬人 | cash doesn't bite |
 | 风投仓位 | venture bucket (tracked outside the main exposure) |
+| 股债六四 / 再平衡 / 超调 | 60/40 stock–bond mix / rebalancing / overshooting the target weight |
+| 定投 / 全仓 / 主观择时 | dollar-cost averaging / all-in / discretionary timing |
+| 投资政策声明 (IPS) | investment policy statement |
+| 卫星仓 / 核心仓 | satellite / core allocation |
+| 明紧暗松 | tightening openly while easing quietly (Fed) |

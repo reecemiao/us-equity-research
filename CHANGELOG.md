@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.4.0 — 2026-12-22
+Recalibrated from 18 new transcripts (2026-12-01 to 2026-12-22): 16 daily market reads and 2 weekly member deep-dives on 60/40 and on choosing an investing style.
+- SKILL.md: a route for "how should I invest?" questions; forced vs voluntary buyers in Workflow A; guidance-gap and 10-Q checks in C; the pattern-day entry check in D; far-to-near estimate cuts in F.
+- `market-structure-flows.md`: forced vs voluntary buying, sold-out CTAs as a relay, negative-gamma bleed, the witching close and year-end strike as decision lines, pension-buying scale, 23-hour trading, the 50-DMA washout test, and XLP/XLV as a rotation gauge.
+- `valuation-earnings.md`: far-year cuts as early warning, policy haircut by revenue share, contract-default risk behind a low P/E, shrinking guidance surprise, backlog and 10-Q diffs, street 2027 targets.
+- `sector-theme-playbooks.md`: 2027–30 capex model cuts, growth peak vs decline, demand vs share when an AI lab misses, firm-level AI adoption, lenders returning as the counter-signal.
+- `macro-playbook.md`: hawkish/dovish relative to pricing, near vs far rate path, hiking with reserve purchases, export-control law with China revenue shares, analogue charts.
+- `technical-rules.md`: the 61.8% rebound as a decision point, one pattern day is not a bottom, the pattern-day entry check.
+- `position-risk-rules.md`: new §9 with a four-style comparison, a self-test, the stock-picker trial and 60/40 rules.
+- Case studies 26–28, plus heuristics, glossary terms and data sources.
+
+**Full audit** — all 373 transcripts (2025-08-31 to 2026-12-22) were re-read against the skill.
+- Rules corrected:
+  - The 25% red line applies from the first tranche, not only once a position is fully built.
+  - CTAs that have sold half are not sold out; only flat or net-short CTAs are.
+  - VIX 20–22 is the "preparation" band (was 18–20).
+  - Index funds buy near the close around the effective date, not at the open.
+  - Next-year capex is confirmed in Q4 reports; monetization is judged after Q2 and Q4 reports.
+  - Also: JPM collar short put (~20% below spot), implied move from a raw straddle, VWAP formula, island bottoms, the 5.5–6% yield zone, survey consensus, net equity supply.
+- Cases corrected: 5, 7–9, 16–20, 22 and 26, including a note that the SOXX levels are pre-split.
+- Added across the references: earnings-date and guidance-basis checks, supplier-target vs customer-budget test, contract exit terms, counterparty coverage, guarantor rating, stress prices, rebound-quality test, broken-mega-cap count, leverage-exhaustion rule, quarter-end pattern discount, liquidity floor, IPO day-one mechanics and more.
+- Scripts: `forward_valuation.py` growth table now matches the documented one, and it flags decline-type and negative EPS; `position_plan.py` rejects impossible level sets and negative weights and flags the 10% / 15% limits; both print help on non-UTF-8 consoles.
+
+**Changed views**
+- Index buy zones moved down after the December break: ~6,800 first, 6,400–6,500 as the extreme (was a 6,500–6,700 reserve).
+- A shrinking-volume decline is benign only in an intact trend; in a market-wide breakdown it means buyers are absent, so no passive bids.
+- "Don't rebalance on a calendar" now applies to stock-picking accounts only; 60/40 uses a ±5-point band with a 6–12 month check as backup.
+- Out-year EPS (FY+2, FY+3) is still not used for valuation but is now tracked as an early warning.
+- From October 2026 AI leaders are bought on a 20–30× band; 30–40× is only the optimistic case.
+- A lowered bar can help an out-of-favour name catch up; it is "not news" only for fully priced ones.
+
 ## 1.3.0 — 2026-12-09
 Recalibrated from 33 new transcripts (2025-08-31 to 2026-07-11). All are weekly member deep-dives: earnings-season valuation tables for Q3-2025, Q4-2025 and Q1-2026, sector EPS tables, and teaching episodes on flows, options and technique.
 - SKILL.md:

@@ -8,21 +8,28 @@ Usage:
   python position_plan.py implied --price 150 --iv 0.65 --days 21   # from implied vol (annual, decimal) and calendar days
   python position_plan.py implied --price 150 --straddle 20.2       # from the ATM straddle mid
 
-rr       : reward/risk ratio; flags trades under 2:1 and ~1:1 'no edge' setups.
+rr       : reward/risk ratio for a long (stop < entry < target) or a short (target < entry < stop);
+           flags trades under 2:1 and ~1:1 'no edge' setups.
 tranches : splits a target portfolio weight across graded zones by weight units
            (put the least at aggressive levels, the most at long-line levels).
 implied  : the options-implied ~68% range; a move outside it is a genuine surprise.
            Give the 1-sigma move directly (--move), or derive it from implied vol (--iv, --days)
            or from the ATM straddle (--straddle; straddle ~= 0.8 x 1-sigma move).
 """
-import argparse, math
+import argparse, math, sys
+
+# Chinese terms in the help text must not crash consoles that are not UTF-8.
+for _s in (sys.stdout, sys.stderr):
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(errors="replace")
 
 def rr(a):
+    if not (a.stop < a.entry < a.target or a.target < a.entry < a.stop):
+        raise SystemExit("levels don't form a trade: a long needs stop < entry < target, a short needs target < entry < stop")
     risk = abs(a.entry - a.stop); reward = abs(a.target - a.entry)
-    if risk == 0:
-        raise SystemExit("stop equals entry")
     r = reward / risk
-    verdict = ("no edge (~1:1) - pass unless conviction is very high" if r < 1.5
+    verdict = ("below 1:1 - gambling, pass" if r < 0.995
+               else "no edge (~1:1) - pass unless it is a documented high-win-rate setup (technical-rules.md section 11)" if r < 1.5
                else "acceptable but thin" if r < 2 else "good")
     print(f"risk {risk:g} ({risk / a.entry:.1%}), reward {reward:g} ({reward / a.entry:.1%}), R/R = 1:{r:.2f} -> {verdict}")
 
@@ -32,7 +39,13 @@ def tranches(a):
         name, rng, units = z.split(":")
         zones.append((name, rng, float(units)))
     total = sum(u for *_, u in zones)
+    if total <= 0 or any(u < 0 for *_, u in zones):
+        raise SystemExit("weight units must be positive")
     print(f"target weight {a.target_weight:g}% split over {len(zones)} tranches")
+    if a.target_weight > 15:
+        print("  ! above the 15% single-stock cap (fine only for a broad index ETF)")
+    elif a.target_weight > 10:
+        print("  ! above the 10% single-stock warning line")
     for name, rng, u in zones:
         print(f"  {name:<12} {rng:<14} {a.target_weight * u / total:.2f}% of portfolio")
     print("  Rule: an aggressive level only gets a token size; buy only on a stop-decline pattern; skip a zone that breaks on the close and wait for the next strong zone.")

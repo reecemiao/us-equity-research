@@ -6,12 +6,14 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 
 - **Close or next open only.** A level is broken or cleared only on the closing price or the next session's opening print. Intraday, pre-market and after-hours moves don't count. A gap open beyond the level *is* the break (the open continues the prior close). "差一分钱也是没过": a close at 227.98 vs a 228 trigger is not a breakout.
 - **Practical exception:** if minutes before the close price is far beyond the level, or an early deep break keeps failing its rebounds, act early.
+- **System flows are the exception:** CTA triggers and the negative-gamma line fire on an intraday touch (`market-structure-flows.md` §1). Prepare for the selling before the level; judge the structure on the close.
 - **Buffers:** shade triggers ~$1 or ~0.5% to avoid option-flush false breaks (e.g. 416 → 412, 175 → 174). If heavy volume trades at a level without a close through it, nudge the trigger just above the new high.
 - **Low-volume breaks are suspect.** A slow slide below a line on *lower* volume (缩量下跌) is a volume-price divergence and a possible false break: wait one more day. A gap below on volume is decisive.
 - **Retest test:** after a break, is the broken level rejected repeatedly (real) or reclaimed immediately (纸糊, paper-thin)?
 - **Why the close and open (2026-01):** both are auctions that clear at the price where the most shares trade, so they are the institutions' collective price. The open reprices overnight news (an after-hours spike can open ~3% lower); the close is the benchmark for index levels, fund NAVs, ETF rebalancing and trader pay. Extended-hours prints are thin and retail-led.
 - **A broken zone is reclaimed only by a close above its top** (2026-01). Once 100–120 support breaks, a close back at 105, or even 119, is a rebound after a breakdown (破位后的反弹); the bottom edge is where the resistance starts, not a trigger.
 - **Execution after a confirmed break:** after a close above resistance, buy after hours or wait next session for a pullback to the flipped level; in a strong tape split the order (e.g. 122 + 119) or accept paying up. After a close below support, sell after hours or into the next rebound into the broken zone, accepting that a weak tape may not give one. An overnight reversal on genuinely new information (*LMT, 2026-01-07/08*) is decided by the next open.
+- **A failed breakout** is a close or open below the breakout day's low. It ends the window for a fast move up; it doesn't by itself start a downtrend (2026-09).
 - Widely shared levels get front-run: fills often come slightly above a popular support (2025-10).
 
 ## 2. Levels as graded zones
@@ -30,7 +32,7 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
   - Once a point breaks, the zones overlapping it become secondary. A stock whose structure is fully broken (*OKLO, 2026-04*) has zones only: weight them by time, then volume.
   - Daily is the minimum timeframe for US stocks; switch to weekly when the daily is unclear; monthly loses too much.
   - Stacked strong supports usually mean institutional ownership and a steadier stock; retail-heavy names are less stable (2025-11).
-- **Technicals need institutional participation.** They are self-reinforcing statistics ("市场本无路，走的人多了就成了路"), so they work best above ~$20bn market cap; ~$10bn is the floor and < $5bn is unreliable; OTC or promoted names are invalid (2026-09).
+- **Technicals need institutional participation.** They are self-reinforcing statistics ("市场本无路，走的人多了就成了路"), so they work best above ~$20bn market cap; ~$10bn is the floor and < $5bn is unreliable; OTC or promoted names are invalid (2026-09). Check daily dollar turnover too: below ~$20m normally don't follow the stock, below ~$10m is dangerous because you may not get out without moving the price (2025-09).
 - **Small vs big structure:** breaking a small downtrend line, box top or small W-bottom inside a reasonable valuation zone justifies only a small add; the big structure overhead still decides the trend.
 - **Untested ranges:** give no levels for stocks listed less than ~1 year (no chip exchange). Supports older than ~5–12 years are weak because the holders are gone. Vertical rallies leave air pockets (真空地带, "大马路平趟") with nothing to stop a fall.
 - **Trapped supply (套牢盘):** estimate how many months of heavy volume sit above the price. Long, heavy ranges that break down become resistance for months; former longs become swing voters at their breakeven.
@@ -47,7 +49,10 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - "涨多涨少和反弹反转是两回事": the size of a bounce says nothing about rebound vs reversal; only reclaiming specific levels does.
 - Breakouts usually retest (~6–7 times in 10). Lower expectations after a breakout.
 - **Two-step breakout:** step 1 breaks the downtrend line, step 2 breaks the prior strong resistance; then target the prior high.
+- **A second break of the same level counts for more** (2025-09): reclaimed, traded above for days and lost again means more trapped supply, so expect a deeper pullback and raise the reclaim line.
+- A trendline's authority comes from the number of touches as well as its age. A low-volume gap over a month-old line with few touches is a suspected breakout (疑似突破): stay neutral until volume expands or the next resistance is cleared (2025-12).
 - Descending trendlines drift lower over time and have drawing error, so confirm with an extra day, a higher open/close and volume. Breaks of very steep lines are unreliable. A steep up-slope means even sideways action breaks the line.
+- **A rebound to 61.8% of the last down leg is the decision point** (2026-12): shorts attack there because their stop is close, and dip-buyers take profit. It has to clear quickly on volume with a new buyer. *SPX 7,844 → 6,882 → rebound toward ~7,500 (61.8%); it stalled near 7,400 in early Dec 2026 and was back under 7,000 by 14 Dec.*
 - Triangle breakouts near the apex are less valid than those from the wide middle.
 - **"涨跌同源":** upside and downside distances from a pivot are often similar.
 - **"缓涨急跌":** rises are slow, drops are fast; slow spiral rises with chip exchange are the healthy kind ("慢涨比快涨好").
@@ -58,13 +63,18 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 1. High: a heavy-volume standard reversal candle (long lower shadow, bullish engulfing) at strong support.
 2. Medium: a 3-day combination pattern (≈50–60%), or sideways stabilisation ("横弹也算止跌").
 3. Low or invalid: a low-volume pattern; a pattern whose close is a new low or below the prior day's real body; an intraday V with no daily pattern.
-- A pattern is invalidated by a close below the pattern day's low.
+- A pattern is invalidated by a close below the pattern day's low; for a multi-day combination, below the lowest low of the set. Once broken it becomes a continuation of the decline (下跌中继).
 - Never buy into a 光头光脚大阴线 (full-body bearish marubozu with no wicks) on volume.
+- **One pattern day is not a bottom** (2026-12). Buying a valid volume pattern at strong support is correct; calling it a reversal is not. Treat it as a rebound until overhead zones are reclaimed or the next major expiry has passed.
+- **Discount patterns in the last week of a quarter** (2026-06): mechanical rebalancing creates volume, stop patterns and apparent rotation. Take direction from the first full week of the new quarter. Close-based breaks still count.
+- **Second or third leg down:** a small gap, a probe and a long lower wick on volume is good; a large gap with a short wick justifies a small position at most (2026-12).
+- **Triage after a V-reversal day** (2025-11). Strong: support held on rising volume, near the valuation floor, little supply above. Neutral: mid-range on shrinking volume. Weak: a new closing low, a late slide while the index holds, or weeks of trapped supply. Expect divergence, not a common rally.
+- **Pattern-day entry check** (2026-12): the index turning doesn't make every stock buyable. Ask (1) did it gap so far that the stop is wide? (2) is strong resistance only a few percent above? (3) is there a real support to anchor the stop, or is price in the middle of an empty range? (4) is there an earnings report in the next day or two? Fail (1), (2) or (4) → pass. Fail (3) only → a coin-flip, small or skip. Case 28.
 
 **Stall / top (滞涨 / 见顶形态), for trimming.**
 - A stall whose close is at a new recent high is neutral: keep holding ("收盘价新高就中性看待").
 - **High-volume stall (放量滞涨)** = trim signal. Low-volume stalls are ignored.
-- Island reversal (岛形反转) = confirmed top/stall; a gap-down island becomes medium resistance. An island *bottom* fails if the gap is filled the next day.
+- Island reversal (岛形反转) = confirmed top/stall; a gap-down island becomes medium resistance. A next-day gap fill weakens an island *bottom*; it has failed if price then closes back inside the pre-gap candle's body within one or two sessions.
 - Two-day engulfing on volume = textbook warning; invalidated by a close above the pattern high.
 - One-day top: new high → stall → close at support on volume (high-beta names).
 - Spike-and-fade into resistance on good news (冲高出货) = distribution.
@@ -80,21 +90,23 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - **Multi-timeframe:** daily overbought with weekly/monthly not overbought = room left. Weekly/monthly overbought or divergence = late-stage trend that must repair on that timeframe (timing unknown). Daily RSI ≈ 20 on an index or sector ETF = rare oversold (bounce likely, not guaranteed).
 - **Moving averages:** the 100-DMA and 200-DMA are quant/institutional buy triggers and the typical correction target. Losing the 200-DMA = consolidation phase. A rising MA catching up to a flat price forces a resolution. Below the 200-DMA is not an entry for a weak sector.
 - **Bollinger:** the daily middle band as the bull/bear pivot for swing names; weekly/monthly upper bands as caps.
-- **Rolling VWAP = the institutions' cost line (2025-12).** 13F filings arrive up to ~45 days after quarter-end; a rolling multi-day VWAP shows aggregate cost daily. Typical price (H+L+C)/3 × volume, summed over a **5-day** window (10-day is similar; 60-day shows slower money); trading desks are judged against these windows. Four states:
+- **Rolling VWAP = the institutions' cost line (2025-12).** 13F filings arrive up to ~45 days after quarter-end; a rolling multi-day VWAP shows aggregate cost daily. Sum typical price (H+L+C)/3 × volume over a **5-day** window and divide by total volume over the same window (10-day is similar; 60-day shows slower money); trading desks are judged against these windows. Four states:
   1. **Fresh break below**, usually on volume: institutions are selling; how far it falls is set by the support map, not the line.
-  2. **Staying below:** they are underwater; the falling line acts as resistance, and rebounds to cost get sold.
+  2. **Staying below:** they are underwater and the falling line acts as resistance, but much of the selling is already done; watch for accumulation and a stop pattern at mapped support.
   3. **Reclaim:** selling is largely done; a reversal is confirmed when the next day follows through, a pullback holds near the line and the line turns up.
   4. **Staying above:** they hold and add lightly; in consolidations the line catches up and becomes support.
+  - Distance matters: a wide gap between price and the line means the trend is likely to continue; price hugging the line is the decision point.
   - The line lags the trades ("成交在前，黄线在后"); judge the reaction at support. It needs institutional volume (large caps, not illiquid names), and it never replaces the graded zones and stop patterns. *NVDA broke its 5-day cost on 2025-12-11 and drifted lower; its 60-day cost had been underwater since late August.*
 - **Fibonacci 38.2% / 61.8%** retracements of the last big leg = "allowed" pullbacks that keep the bull structure.
 
 ## 6. Volume
 
 - Low-volume (缩量) moves are treated as sideways, whatever the direction ("无效行情"). Shrinking-volume declines in good names = "下跌无忧，倒车接人" (the bus backing up to pick up passengers).
+- **Exception (changed 2026-12):** in a market-wide breakdown, a shrinking-volume slide means buyers are absent, not that the fall is safe; a little selling moves price a lot. Don't leave passive bids. Wait for a volume candle with a long lower wick ("不见兔子不撒鹰").
 - Above-average volume = real active money. Stair-step rising volume (阶梯式放量) = very strong. Modest steady volume increases (小增量上行) = early accumulation.
 - Rising price on sharply shrinking volume = price-volume divergence, so protect profits. Short covering shows up as volume on up-days; when that volume fades, the squeeze is over.
 - Rising volume at the low end of a strong-support range = turnover / absorption, not yet bearish.
-- Witching, rebalancing and index-inclusion days distort volume (opening and closing auctions).
+- Witching, rebalancing and index-inclusion days distort volume (opening and closing auctions). A stall on a known passive-selling date isn't a top if the low came early and the close recovered about half the drop; use that day's low as the arbiter (*SOX, 2026-04-27*).
 
 ## 7. Intraday & index rules
 
@@ -102,6 +114,9 @@ Technicals here are an **execution and risk tool**, not a forecasting religion. 
 - Use a high-volume day's low or high as the short-term arbiter (a close below confirms a pullback; a new high confirms continuation).
 - Index first: time the market off the **SPX**; the NDX won't move independently. A V-reversal needs an SPX new high to confirm.
 - Futures–cash basis: estimate the cash open from futures and map it onto trigger levels to build opening scenarios. Weekend CFD quotes on indices are thin and not a signal; wait for the Sunday-evening futures open (2026-03).
+- A broken QQQ or SOXX drifts while SPX holds; acceleration needs SPX to break too (2026-07).
+- **When a sector ETF loses its line, don't liquidate the sector.** Sort holdings by their own chart and valuation: broken and overvalued goes first, intact and near its band is a later buying chance. Swing trades in the ETF stop there (*SOXX, Oct 2026*).
+- **Give a low an expiry date and a falsifier** (2026-12): "the likely low until late-January capex guidance, ±5%", with the reasons and the one thing that would break it.
 - Upper half vs lower half of a range: a break of the upper half means a grind (拉锯), not a crash.
 
 ## 8. Risk/reward from levels

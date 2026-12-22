@@ -27,7 +27,7 @@ Worked examples showing the method end to end. **All prices and levels are histo
 
 ### 5. Canary of a narrative (ORCL, Oct 2025 – Jan 2026)
 - **Signals:** ORCL fell on its own big order (it was the spender, with funding unknown), debt/equity ~500%, CDS 44 → 115 → 149, and its bonds traded wider than BB junk.
-- **Lines:** 270 = −20% bear; 231 = the launch platform of the vendor-financing rally, so breaking it means institutions are voting with their feet. It broke 229 on volume and was followed by PLTR, TSLA, MSFT and AMZN breaking their key levels.
+- **Lines:** 270 = −20% bear; 231 (refined to 229 on 6 Nov) = the launch platform of the vendor-financing rally, so breaking it means institutions are voting with their feet. It broke 229 on volume and was followed by PLTR, TSLA, MSFT and AMZN breaking their key levels.
 - **Lesson:** use the weakest balance sheet as the canary and set the line at the narrative's launch point.
 
 ### 6. Earnings "great, reaction not good enough" (NVDA, Nov 2025)
@@ -36,23 +36,23 @@ Worked examples showing the method end to end. **All prices and levels are histo
 - **Lesson:** judge the reaction against positioning, not the print.
 
 ### 7. Swing R/R discipline (TSLA, Dec 2025)
-- **Setup:** heavy call OI at 430–450 pinned price. A breakout above 452 on a Friday close made it right side, target the prior high ~488, structure stop 416.
-- **R/R:** from 452 ≈ 1:1 (pass); from a ~439 pullback ≈ 2:1 (take it). It hit 489 (target met), then gave back to 467 as profit-taking came at target, R/R < 1:1, wait.
+- **Setup:** heavy call OI at 430–450 pinned price. A close above 452 on Thursday 4 Dec, a day before weekly expiry, made it right side (Friday held flat on low volume), target the prior high ~488, structure stop 416.
+- **R/R:** from 452 ≈ 1:1 (no edge; optional); from a ~439 pullback ≈ 2:1 (take it). It hit 489 (target met), then gave back to 467 as profit-taking came at target, R/R < 1:1, wait.
 - **Lesson:** compute R/R before entry; pullbacks inside the structure buy better odds.
 
 ### 8. Liquidity stampede and the red line (software / INTU, Jan–Feb 2026)
-- **Setup:** a left-side build in tranches (2% starter of a planned 8%) during the "AI kills software" story. BDCs held ~20% of their loans in software, so redemptions forced selling regardless of fundamentals.
+- **Setup:** a left-side build in tranches (half built: 4% of a planned 8%, average ~589) during the "AI kills software" story. BDCs held ~20% of their loans in software, so redemptions forced selling regardless of fundamentals.
 - **Rules applied:** no add without a valid daily stop-decline pattern (an intraday V didn't count). The red line was set at ≈25% loss on the planned full-position cost (379), later moved to 375 because of a heavy-volume shelf (close basis).
-- **Outcome:** it opened at 374.9, so he stopped out (~1.5% of the account) and rotated the exposure into the lower-beta sector leader (MSFT). Earnings later proved solid; the discipline held anyway.
+- **Outcome:** an open at 374.9 confirmed the break and the exit was at ~371: −37% on the shares held, ~1.5% of the account. The plan was to move the exposure to the more diversified sector leader (MSFT), filled only in April (case 12). Earnings later proved solid; the discipline held anyway.
 - **Lesson:** sizing limits the damage; discipline beats conviction in a liquidity regime.
 
 ### 9. Index triggers and the two-path open (SPX, Feb 2026)
-- **Setup:** SPX 6932 after a gamma-driven rally; CTA trigger at 6907; dealers' 7000 long-gamma cap. Strong open → dealers forced to buy → 7200. Weak open below 6900 → CTA plus dealer selling. VIX drift was the tell.
+- **Setup:** SPX 6932 after a gamma-driven rally; CTA trigger at 6907. The previous week's 7000 dealer cap was gone and dealers were neutral to short gamma near spot. Strong open → dealers forced to buy → 7200, the next long-gamma strike. Weak open below 6900 → CTA plus dealer selling. VIX drift was the tell.
 - **Outcome:** it broke 6900 on heavy volume with broad declines, so the first CTA sell fired. A SpotGamma pivot of 6900 gave a 6800–7100 box; it reclaimed 6900 later on volume.
 
 ### 10. War shock anchored on a clock (SPX, Mar–Apr 2026)
 - **Map:** CTA trigger 6707 → gamma flip 6600 (index-buyer entry) → 6104 if broken. Scenario floors: Hormuz reopens within 2 months → ~6100; 2–6 months → ~5500; > 6 months → no floor.
-- **Path:** valid stop patterns near the 200-DMA were the "first leg", not a bottom. The 200-DMA broke; the collar (6475) and CTA (6381) triggers fired the same day. He stayed calm because dealers and CTAs were sold out and a 10% correction is normal.
+- **Path:** valid stop patterns near the 200-DMA were the "first leg", not a bottom. The 200-DMA broke; the collar (6475) and CTA (6381) triggers fired the same day. He stayed calm because dealers and, by late March, CTAs (net short) were sold out and a 10% correction is normal.
 - **Outcome:** a 6316 low. Pension rebalancing and a short squeeze gave +2.9% (labelled a rebound because of breadth and trapped supply). A ceasefire then triggered CTA buying ($30–45bn expected) and a melt-up.
 - **Lesson:** levels come from flows plus a fundamental scenario anchored on a macro clock.
 
@@ -78,25 +78,27 @@ Worked examples showing the method end to end. **All prices and levels are histo
 
 ### 16. False break vs real break (SOXX, Jun–Jul 2026)
 - **False break:** a close below a steep trendline that was a slide on *lower* volume, so "watch one more day". Next day +8%.
-- **Real break:** an open below 554 after two weeks of shrinking-volume highs. Rallies into 554–582 were rebounds; a reversal needed > 621 (it failed).
+- **Real break:** an open below 554 after two-plus weeks of failed attempts at the prior high, in the ETF's heaviest-volume month on record. Rallies into 554–582 were rebounds; a reversal needed > 621 (it failed). The line was re-drawn as a base formed: by early August a close or open above 580 counted.
+- **Price note (cases 16–17):** pre-split prices. SOXX split 3-for-1 on 2026-11-05, so divide by three to compare (554 ≈ 185, 582 ≈ 194, 621 ≈ 207).
 
 ### 17. "Don't short here" (SOXX, Jul 2026)
 - At the 100-DMA after −6.8% intraday he listed four reasons not to short: quant buying at the 100-DMA, shorts covering at the first support by discipline, near-oversold RSI, and R/R 1:2 (6% down vs 10% up). The real short zone was 550–584 resistance.
-- An opex gamma squeeze followed (29/30 constituents up), which he still labelled a rebound into resistance.
+- The next session opened below the 489 line and fell to ~465, most of the 6% allowed for, trapping dip buyers. The day after, a gamma squeeze ahead of Friday's expiry lifted 29 of 30 constituents, still labelled a rebound into resistance.
+- **Lesson:** "don't short here" was about reward against risk, not a claim that the low was in.
 
 ### 18. Governance exit with pre-committed triggers (NVDA, Nov 2026)
-- **Pre-set rules:** a break below 174 on the open → trim half; CEO departure → full exit regardless of price (the investment thesis was the founder's strategy).
+- **Pre-set rules:** an open or close below 174 → trim half; CEO departure → full exit regardless of price (the investment thesis was the founder's strategy).
 - **Execution:** it opened at 173 and he trimmed at 174.2. When the CEO left, he waited for the earnings print (oversold, near support) and sold everything the day after. It fell further, then the CEO was reinstated and the stock gapped up; he did not rebuy.
 - **Lesson:** separate technical trims from thesis exits and time execution around catalysts. Accept being "wrong" on price as the cost of discipline.
 
 ### 19. Credit, not demand (AI drawdown, Oct–Nov 2026)
-- **Evidence:** no AI IG issuance for weeks, chip-collateral debt windows shut, a neocloud's CDS above 1,000bp, META equity plus ATM, hyperscaler Q3 combined FCF negative. At the same time MSFT sold a AAA 40-year bond 4.6× covered at +86bp.
+- **Evidence:** no AI IG issuance for weeks, chip-collateral debt windows shut, a neocloud's CDS above 1,000bp, META equity plus ATM, hyperscaler Q3 combined FCF negative. At the same time MSFT's $25bn ten-tranche AAA deal (maturities up to 40 years) was 4.6× covered at +86bp.
 - **Framework:** sort tech into four buckets (shovel sellers / externally financed data centres / hyperscalers / non-AI havens). Buy only high-credit names priced at or below the 1-year forward band. "The market says no to risky borrowers, not to AI."
 
 ### 20. Rates up, index up: a red line that stopped working (SPX, Sep–Oct 2026)
 - **Data (2026-10-03):** 10y 5.27% (highest since 2007), 10y TIPS ~2.8%, MOVE breaking its downtrend, ERP < 1%, Brent ~$102. Yet SPX closed 7,722, near its 7,816 high, while RSP was −6.8% from its August high.
 - **Diagnosis:** the yield rise was mostly real yield; AI-led EPS upgrades outran multiple compression; the top 10 were ~40% of SPX and cash-rich. The rate damage showed in RSP, small caps, REITs and utilities, not the index.
-- **Changed rule:** 5% on the 10y stopped being an index-level red line. The new index danger zone was 5.5–6% held for 2–3 months, or TIPS > 3%. The first hard test moved to fundamentals: the Jan–Feb 2027 capex guidance against the ~$1.1tn consensus.
+- **Changed rule:** 5% on the 10y stopped being an index-level red line. The next danger zone was 5.5–6% held for 2–3 months, or TIPS > 3%, mainly for small caps and growth; for the index it counts as one leg of the "perfect storm". The first hard test moved to fundamentals: the Jan–Feb 2027 capex guidance against the ~$1.1tn consensus.
 - **Lesson:** when a classic threshold fails, find which channel (EPS or P/E) is absorbing the shock, and watch the parts of the market that don't have the offset.
 
 ### 21. "A P/E event, not an EPS event" (SPX, Nov 2026)
@@ -106,10 +108,11 @@ Worked examples showing the method end to end. **All prices and levels are histo
 - **Lesson:** separate the multiple from the earnings; buy P/E compression with tranches, and exit on EPS evidence, not on price.
 
 ### 22. Pricing an IPO from the growth it implies (ANT, Nov 2026)
-- **Inputs:** a $70–78 range, 18.0bn fully diluted shares (13.09bn at listing), ~$81bn revenue run-rate. On the full count that is ~17× forward P/S, not the ~12–13× the listing count suggests.
-- **Implied growth:** ~17× P/S priced roughly 40–50% 2027 revenue growth. The ladder: ≥ 50% → $100–120; 40–50% → $70–80; 35–40% → ~$68 (below issue); 20–30% → $50–60; < 20% → at least halve. The bank high case (~70% CAGR) was given < 5% probability. Reference: > 30%-growth tech traded at a median ~12–16× P/S.
+- **Inputs (10 Nov filing):** a $70–78 range, 18.0bn fully diluted shares (13.09bn at listing), ~$81bn revenue run-rate. On the full count that is ~17× forward P/S, not the ~12–13× the listing count suggests.
+- **Implied growth:** ~17× P/S priced roughly 40–50% 2027 revenue growth. The ladder: ≥ 50% → $100–120; 40–50% → $70–80; 35–40% → ~$68 (below the range); 30–35% → ~$65; 20–30% → $50–60; < 20% → at least halve. The bank high case (~70% CAGR) was given < 5% probability. Reference: > 30%-growth tech traded at a median ~12–16× P/S.
 - **Supply and demand:** day-1 float 6.3–8.7%, ~23 lockup release points in year one, ~20% retail allocation (weak institutional appetite), SOX already in a bear market.
-- **Monitoring:** two KPIs each quarter, revenue growth (> 40%) and operating margin (from ~15% toward > 35%). No technical levels for a year.
+- **Monitoring:** two KPIs each quarter, revenue growth (> 40%) and operating margin (from ~15% toward > 35%). No technical levels in the first year (`technical-rules.md` §2).
+- **Outcome:** priced on 18 Nov at $83, above the range (~18× P/S, ~50% 2027 growth implied), with day-1 sellable stock raised to 7.3–9.7%. It opened at 111.5, held 115.1 for minutes and closed 15.6% off the high: +17% for allocated buyers, a loss for anyone who bought the open.
 - **Lesson:** the price is a growth forecast; translate it, decide which rung you believe, and let the lockup calendar set the timing.
 
 ### 23. The revision count turns before the index does (Q4-2025 season → Mar 2026)
@@ -128,3 +131,24 @@ Worked examples showing the method end to end. **All prices and levels are histo
 - **Quality:** AMAT's run came with FY27 EPS raised to 15.6; CSCO's came with FY26 nudged 4.14 → 4.20 at 120 against a 90 next-FY ceiling, a concept ride. NVDA, not stretched, was the leader with limited downside.
 - **Rule applied:** holders ride with an exit pattern or scale out into strength; non-holders don't chase; when a whole group is red, a pullback has followed each time (SOXX broke down in June–July 2026, case 16), harshest for the most stretched and the concept riders.
 - **Lesson:** convert "overvalued" into months of time risk, and ask whether real EPS raises stand behind the price.
+
+### 26. The easy part of a rally (SPX, 14–18 Dec 2026)
+- **Setup:** after a hawkish Fed (9 Dec) and a day with 474 members down (10 Dec), SPX leaked to ~6,980 in negative gamma with shrinking volume, buyers waiting and a ~$2.6tn expiry on Friday. Decision line: the Friday close against 6,800; below it, 6,400–6,500.
+- **Path:** 16 Dec brought volume stop patterns at strong support in SPX, the Dow and the Russell (buyable, still a rebound). On 17 Dec SPX rose ~3% and NDX 4.3%. Friday closed at 7,301.
+- **Who bought:** forced buyers, mainly: dealers unwinding negative gamma (~$25bn estimated, ending around 7,250–7,300 and with the expiry) and pension rebalancing (~$63bn estimated to year-end, shrinking as SPX rises). News helped too: the first vendor-platform loan and official support for NVDA's CEO. No SPX member made a 52-week high that week and 33 made lows; RSP rose < 2% against 11% for SOX.
+- **Read:** the free ride was over. The next leg needed hedge funds to pay up, then CTAs above ~7,500. Working line: 7,250, the largest year-end strike. Base case: a range into the holidays, not a V.
+- **Lesson:** after a fast rebound, ask who was forced to buy and when they stop.
+
+### 27. The far year breaks first (semis, Dec 2026)
+- **Signals:** within two weeks, OpenAI's revenue was reported flat (4 Dec), a data-centre model cut 2027–30 capex by ~$1.3tn (7 Dec), and AVGO's FY29 EPS was cut 13% while FY27–28 revenue was raised. NVDA's 10-Q admitted neocloud funding trouble (9 Dec) and Nscale paused a $45bn site (10 Dec).
+- **Check:** broad 2027 semis EPS had not been cut. The sell-off was the multiple giving up its growth premium for 2028, so it was not yet the cycle-end signal (摔杯).
+- **Counter-evidence:** on 16 Dec lenders were reported in talks on the first loan from a vendor-backed platform (~$17bn), and SOX rose more than 6%.
+- **Next tests:** the Jan–Feb 2027 capex guidance, and whether cuts move from FY29 to FY28 to FY27.
+- **Lesson:** place each cut on a timeline. The nearer the year being cut, the more serious it is.
+
+### 28. Same green day, three different entries (TSM, MU, AMD, 16 Dec 2026)
+- **TSM ~300: buyable for a light or empty position.** A three-day combination pattern on volume at a fair price. Drawback: the just-broken 320–350 zone and a downtrend line overhead, so the target was a rebound to ~350. A heavy holder had no reason to hurry.
+- **MU ~800: pass.** It opened up ~7% and faded, strong resistance started at 858, and earnings were due the next day. Buying meant gambling on the report.
+- **AMD ~445: a coin-flip.** A strong day in the middle of a wide empty range, with no nearby support to set a stop against.
+- **After:** MU rose another 7%, then lost it after hours on a good report and traded down as much as 10% on 18 Dec. AMD reached its 501 resistance the next day, where chasing no longer made sense.
+- **Lesson:** the index gives permission; the stock's own gap, levels and calendar decide the entry.

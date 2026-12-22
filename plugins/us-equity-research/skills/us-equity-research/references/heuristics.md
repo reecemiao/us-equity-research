@@ -23,6 +23,9 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **有流动性才有真实的说服力**: only liquid prices persuade; weekend CFD quotes and after-hours prints don't.
 - **人多的地方少扎堆**: avoid the crowd; patience in a non-moving quality name beats chasing what already ran.
 - **炒得越来越小**: when a theme trade migrates to ever-smaller corners of its supply chain, it is running out of story.
+- **最简单的部分已经涨完**: the easy part of a rally ends when the forced buyers finish; then someone has to choose to pay up.
+- **太阳底下没有新鲜事**: nothing new under the sun; a central bank can tighten with one hand and ease with the other.
+- **故事变成事故还要好几步**: a scary story needs several more steps before it becomes an accident; track the steps.
 
 ## Valuation & fundamentals
 - **股市炒的是前瞻预期**: the market trades forward expectations (6–12 months).
@@ -59,6 +62,8 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **市场本无路，走的人多了就成了路**: technicals work because enough money trades them, so only where institutions participate. A level shifts the odds from 50/50 to ~60/40–70/30; the edge pays over many bets, like a casino's.
 - **时间优先于成交量**: a long-traded range outranks a short burst of heavy volume.
 - **成交在前，黄线在后**: the institutional cost line (rolling VWAP) shows what has already been traded.
+- **不见兔子不撒鹰**: don't release the hawk before you see the rabbit; no order until the volume reversal shows.
+- **顶到屋檐了**: price is up against the eaves; don't chase into strong resistance.
 
 ## Risk & process
 - **计划你的交易，交易你的计划**: plan your trade, trade your plan.
@@ -92,3 +97,6 @@ Short rules of thumb used throughout the method, with Chinese originals where th
 - **会买不会卖没有用**: buying without an exit plan is useless.
 - **子弹再飞一会儿**: let the bullets fly a while before judging a new shock.
 - **慢才是快**: slow is fast; grow principal through income, then compound.
+- **用规则卡死自己**: bind yourself with written rules; the largest risk in most accounts is the person making the decisions.
+- **输小钱想翻本，才会输大钱**: big losses start with trying to win back small ones.
+- **不要把生存权交给小概率事件**: never let your survival depend on a small probability not happening.
